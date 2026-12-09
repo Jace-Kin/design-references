@@ -1,0 +1,86 @@
+{
+  "id": "httpster",
+  "name": "Httpster",
+  "url": "https://httpster.net",
+  "category": "galleries",
+  "episode": 1,
+  "tier": "A",
+  "finalUrl": "https://httpster.net/",
+  "metrics": {
+    "title": "Website Design Inspiration | Httpster",
+    "description": "Website design inspiration. Get inspired by our gallery of creative design ideas and great examples of beautiful award-winning sites.",
+    "lang": "en-AU",
+    "colorScheme": "light",
+    "body": {
+      "fontFamily": "Manrope, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "lineHeight": "25px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "textTransform": "none"
+    },
+    "h1": {
+      "fontFamily": "Manrope, sans-serif",
+      "fontSize": "75.4287px",
+      "fontWeight": "600",
+      "lineHeight": "89.5715px",
+      "letterSpacing": "-2.26286px",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "paragraph": {
+      "fontFamily": "Manrope, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "lineHeight": "25px",
+      "letterSpacing": "normal",
+      "color": "rgb(125, 125, 126)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "Website design inspiration",
+    "h2s": [],
+    "navItems": [
+      "Httpster",
+      "Colourful 923",
+      "Brutalist 5",
+      "Dark 259",
+      "Fullscreen 273",
+      "Grid 647",
+      "Illustrative 282",
+      "Interactive 263",
+      "Light 673",
+      "Low carbon 3",
+      "Minimal 847",
+      "Monotone 52"
+    ],
+    "fonts": [
+      "Manrope"
+    ],
+    "rootVars": {
+      "--grid-gutter": "2rem",
+      "--grid-margin": "2rem",
+      "--grid-columns": "12",
+      "--grid-max-width": "256rem",
+      "--grid-background-color": "rgba(250,0,0,.05)"
+    },
+    "textBlockWidth": 1495,
+    "paragraphWidth": 1495,
+    "paragraphParentWidth": 1495,
+    "estimatedMeasureCh": 187,
+    "hasCanvas": false,
+    "hasVideo": false,
+    "hasWebGL": true,
+    "sectionCount": 0,
+    "linkCount": 3437,
+    "bodyText": " Httpster Styles Types About Toggle light/dark mode Website design inspiration 3116 websites featured Making Software Visit Footer Design Gallery Visit Warren & Mahoney Architects Visit Jacky Winter Gallery Visit Drams Visit Mobbin is the world's largest mobile & web design reference library Bauhaus Clock Visit Visual Journal Visit Benvenusa Italian Wines Visit Developments Visit Patrick Mason Studio Visit Cosmos Visit Overpass Visit Snøhetta Visit Wiz Visit Viens-là Visit Middle Name Visit Ossa Wines Tasmania Visit Vivien's Creative Visit USPS Generational Study Visit Counter Forms Visit Uncut Visit LiveSurface Visit Buffet Digital Visit Care of Chan Visit Balky Studio Visit Huddle Visit Lim London Visit Clairoux Studio Visit Kokopako Visit c23 Studio Visit Deon Libra Visit softGlossary Visit Studio Office Visit Nate Gagnon Visit Aura Powell—Studio Visit Pixel Poetry Visit Spaces by Lovers Magazine Visit Httpster Visit Outreach Visit The Index Visit The School for Temporary Liveness Visit ShopMrBeast Visit Radio Null Rewind 2022 Visit Eclipse Visit Mala Project Visit Mnmllist Visit Man Ray Diary Visit Designed by Women Visit Dark Mofo Visit Lorenzo Dal Dosso Visit Uno Visit Driftime Media Visit Driftime Impact Report 2022 Visit ViViFiCAR Visit Birchmore Group Visit Amie Visit Capital Visit Arc Visit Fellowship Visit 099 Visit Darkroom Visit Heartbeat Drum Machine Visit Heartbeat Drum Machine | CHD-4 Visit JW.S Visit Hype Type Studio Visit Farago Projects Visit Maëlan Le Meur Visit D.A.Consortium Visit The Office of Ordinary Things Visit The Curious Office Visit Shinbu Aikido Club Visit Kada Visit OHM Studio Visit Plastikman & Chilly Gonzales Visit GASS Records Visit Webflow — Pixel perfect sites built by designers Co Projects Visit Crumpler Visit Mubasic Samara Visit R"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:42:29.678Z",
+  "elapsedMs": 8395
+}

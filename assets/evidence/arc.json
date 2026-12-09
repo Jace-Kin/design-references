@@ -1,0 +1,89 @@
+{
+  "id": "arc",
+  "name": "Arc",
+  "url": "https://arc.net",
+  "category": "product",
+  "episode": 3,
+  "tier": "B",
+  "finalUrl": "https://arc.net/",
+  "metrics": {
+    "title": "A farewell to Arc",
+    "description": "Arc is sunsetting on December 22, 2026. What happens next and the transition to Dia.",
+    "lang": "en",
+    "colorScheme": "dark",
+    "body": {
+      "fontFamily": "Marlin, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(11, 11, 11)",
+      "textTransform": "none"
+    },
+    "h1": {
+      "fontFamily": "\"Exposure VAR\", \"Iowan Old Style\", Georgia, serif",
+      "fontSize": "76px",
+      "fontWeight": "600",
+      "lineHeight": "86.64px",
+      "letterSpacing": "-4.332px",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "paragraph": {
+      "fontFamily": "\"ABC Oracle\", -apple-system, system-ui, sans-serif",
+      "fontSize": "18px",
+      "fontWeight": "350",
+      "lineHeight": "25.38px",
+      "letterSpacing": "-0.54px",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "A farewell to Arc",
+    "h2s": [
+      "Timeline",
+      "Bring your Arc setup to Dia",
+      "Questions"
+    ],
+    "navItems": [
+      "Spaces",
+      "Themes",
+      "Folders",
+      "Sidebar",
+      "Pinned Tabs",
+      "Air Traffic Control"
+    ],
+    "fonts": [
+      "Marlin",
+      "Marlin Soft Basic",
+      "Inter",
+      "InterVariable",
+      "Sohne Breit",
+      "Space Mono",
+      "Sohne Breit Extrafett",
+      "EB Garamond",
+      "ABC Favorit Mono",
+      "Marlin Soft SQ",
+      "ABC Oracle",
+      "Exposure VAR"
+    ],
+    "rootVars": {},
+    "textBlockWidth": 1600,
+    "paragraphWidth": 590,
+    "paragraphParentWidth": 590,
+    "estimatedMeasureCh": 74,
+    "hasCanvas": false,
+    "hasVideo": false,
+    "hasWebGL": true,
+    "sectionCount": 10,
+    "linkCount": 19,
+    "bodyText": "A farewell to Arc Arc is shutting down in 13 days Arc, the original browser by The Browser Company, is being shut down on December 22, 2026. Scroll to read what’s happening and see what’s next. Read announcement Timeline October 22 New Arc accounts can no longer be created. For existing Arc members, nothing will change yet. The latest version of Arc adds an option to export all of your data out of Arc, and an even smoother import into Dia. November 23 On iOS and Android, Browse for Me and other AI features will be disabled. Arc Search will continue working as a browser, but you will no longer be able to sign in or sync your tabs. December 22 You will no longer be able to access or use Arc on macOS or Windows. Arc accounts will be deactivated, with their personal data deleted within 30 days. Arc Search for Android will be pulled from the Google Play Store. Bring your Arc setup to Dia Dia is the browser we built to replace Arc. Dia has the features you love, with increased speed and security. Easily import your tabs, spaces, settings, and more in just a few clicks. Spaces Themes Folders Sidebar Pinned Tabs Air Traffic Control Your Spaces are now Profiles Personal Work They come over to Dia with all your info. Use Profiles for work, personal browsing, and everything in between. Swipe between them to switch contexts just like in Arc. Personal Spotify 📖 Read Later 🚙 Road Trip Adventure Journal #36 Airbnb San Diego, CA Midcentury Home with Pool Tiny Home with a View 📖 Reading List The Third Self The New York Times - Discover the latest Something Rich and Strange The Beatles Behind the Scenes 🪐 Space Travel 🎸 Music Best Jazz Albums of All Times How Jimi Hendrix Got His Unique Sound Nike ACG Ultrafly Trail Vox on Culture Joshua Tree Roadtrip Activity - The Browser Company "
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:44:39.352Z",
+  "elapsedMs": 8436
+}

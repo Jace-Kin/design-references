@@ -1,0 +1,78 @@
+{
+  "id": "fonts-in-use",
+  "name": "Fonts In Use",
+  "url": "https://fontsinuse.com",
+  "category": "typography",
+  "episode": 2,
+  "tier": "A",
+  "finalUrl": "https://fontsinuse.com/",
+  "metrics": {
+    "title": "Fonts In Use - Fonts In Use",
+    "description": "A searchable archive of typographic design, indexed by typeface, format, and topic.",
+    "lang": "en",
+    "colorScheme": "light",
+    "body": {
+      "fontFamily": "BentonSansRE, Verdana, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "22.4px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "textTransform": "none"
+    },
+    "h1": null,
+    "paragraph": {
+      "fontFamily": "BentonSansRE, Verdana, sans-serif",
+      "fontSize": "10px",
+      "fontWeight": "400",
+      "lineHeight": "12px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "",
+    "h2s": [
+      "Collection",
+      "Blog",
+      "Collection",
+      "Blog"
+    ],
+    "navItems": [
+      "Sign in",
+      "Collection",
+      "Blog",
+      "Activism(1228)",
+      "Architecture(1558)",
+      "Art(5206)",
+      "Automotive(338)",
+      "Business/Finance(851)",
+      "Education/Academia(2416)",
+      "Entertainment(1660)",
+      "Event(3546)",
+      "Fashion/Apparel(1699)"
+    ],
+    "fonts": [
+      "RelayCond",
+      "BentonSansRE",
+      "VideoJS"
+    ],
+    "rootVars": {},
+    "textBlockWidth": 1420,
+    "paragraphWidth": 0,
+    "paragraphParentWidth": 0,
+    "estimatedMeasureCh": 203,
+    "hasCanvas": false,
+    "hasVideo": false,
+    "hasWebGL": true,
+    "sectionCount": 0,
+    "linkCount": 570,
+    "bodyText": "An independent archive of typography. Made possible by sponsors like Frere-Jones Type Sign in to participate. Collection Blog or combine terms with Advanced Search Topics ▼ Activism(1228) Architecture(1558) Art(5206) Automotive(338) Business/Finance(851) Education/Academia(2416) Entertainment(1660) Event(3546) Fashion/Apparel(1699) Film/TV(2241) Food/Beverage(3364) Governmental/Civic(799) Graphic Design(3220) Health/Fitness(975) Home/Interior(908) Industrial Design(664) Institutional(1549) Kids(907) Lifestyle(1555) Literature(3298) Local(1847) Music(6920) News(583) Performing Arts(1112) Politics(940) Product(2352) Religion/Spirituality(475) Retail/Shopping(1214) Science/Nature(1272) Services(1721) Sports(878) Technology(1618) Transportation(361) Travel(881) Formats ▼ Advertising(2299) Album Art(4613) Art/Illustration(518) Booklets/Pamphlets(2615) Books(7187) Branding/Identity(9395) Ephemera(1333) Exhibition/Installation(1345) Film/Video(1205) Infographics/Maps(602) Magazines/Periodicals(1983) Mobile/Tablet(1124) Newspapers(271) Object/Product(1247) Packaging(2685) Posters/Flyers(6264) Signs(2344) Social Media(1384) Software/Apps(414) Web(6199) Typefaces ▼ Acumin(75) Adobe Caslon(95) Agrandir(68) LL Akkurat(96) Aktiv Grotesk(82) Akzidenz-Grotesk(444) Akzidenz-Grotesk Condensed(98) Albertus(82) Alternate Gothic(180) GT America(178) ITC American Typewriter(92) Ano(71) Antique Olive(87) Anzeigen-Grotesk / Neue Aurora IX(80) Aperçu(96) Apoc(167) Arial(246) Atlas Grotesk(72) ITC Avant Garde Gothic(362) Avenir(108) Baskerville(89) Benton Sans(91) Bodoni(174) Bookman Swash(68) Brandon Grotesque(114) LL Brown(89) Brush Script(90) Century Expanded(104) Century Schoolbook(81) Cheltenham(87) LL Circular(84) Clarendon(152) Compacta(139) Cooper Black(293) Copperplate Gothic(97) Couri"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:43:56.002Z",
+  "elapsedMs": 11199
+}

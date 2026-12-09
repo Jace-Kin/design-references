@@ -1,0 +1,86 @@
+{
+  "id": "resn",
+  "name": "Resn",
+  "url": "https://www.resn.co.nz",
+  "category": "studios",
+  "episode": 3,
+  "tier": "A",
+  "finalUrl": "https://www.resn.co.nz/",
+  "metrics": {
+    "title": "Resn - Creative Digital Agency | Ideation, Design, and Development",
+    "description": "Resn is a creative studio bringing brand, content and digital experiences to life through stories shaped with global brands and emerging innovators.",
+    "lang": "",
+    "colorScheme": "dark",
+    "body": {
+      "fontFamily": "sans-serif",
+      "fontSize": "10px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1": {
+      "fontFamily": "Fort-Extralight, Arial, sans-serif",
+      "fontSize": "48px",
+      "fontWeight": "400",
+      "lineHeight": "48px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "paragraph": {
+      "fontFamily": "Fort-Extralight, Arial, sans-serif",
+      "fontSize": "26px",
+      "fontWeight": "400",
+      "lineHeight": "45px",
+      "letterSpacing": "0.65px",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "Resn · Creative Studio\nEst. 2004",
+    "h2s": [
+      "Resn · Creative Studio",
+      "Bringing your story to life.",
+      "Selected Clients",
+      "Awards",
+      "Resn Customer Privacy Notice",
+      "What information we collect, use, and why"
+    ],
+    "navItems": [
+      "About",
+      "Work",
+      "Contact"
+    ],
+    "fonts": [
+      "Fort-Extralight",
+      "Fort-Light",
+      "Fort-Book",
+      "Fort-Medium",
+      "Fort-Bold",
+      "WorkSans-Thin",
+      "WorkSans-ExtraLight",
+      "WorkSans-Light",
+      "WorkSans-Regular"
+    ],
+    "rootVars": {},
+    "textBlockWidth": 1600,
+    "paragraphWidth": 761,
+    "paragraphParentWidth": 761,
+    "estimatedMeasureCh": 152,
+    "hasCanvas": true,
+    "hasVideo": false,
+    "hasWebGL": true,
+    "sectionCount": 0,
+    "linkCount": 21,
+    "bodyText": "VIEW ALL PROJECTS Resn · Creative Studio Est. 2004 About Work Contact ABOUT Resn · Creative Studio Bringing your story to life. Brand · Content · Experience · Digital Selected Clients TECH INNOVATION & FUTURE AppleGoogleMagic LeapSamsung CLIMATECH & STARTUPS Alpine BioBreakthrough EnergySavorTerraPower FASHION & BEAUTY adidas OriginalsCliniqueLa MerTiffany & Co WEB3 KPRNavigateZentrySylo ENTERTAINMENT & CULTURE NetflixHBORiot GamesPlaystationYouTube AUTOMOTIVE LexusToyotaLucid MotorsSubaruMaserati COLLABORATIONS MCAEstée LauderGetty Research Institute Awards Cannes LionsWebbyD&ADOne ShowAwwwardsFWA VIEW ALL PROJECTS Contact newbusiness@resn.co.nz careers.resn.co.nz WELLINGTON +64 4 385 0705 Level 7/138 Wakefield Street Wellington 6011 New Zealand AMSTERDAM +31 20 2610299 Amsterdam The Netherlands SOCIAL LinkedIn Instagram X GAZETTE PRIVACY It looks like something went wrong. Please try again. Thanks! You are now subscribed. PRIVACY Resn Customer Privacy Notice This privacy notice tells you what to expect us to do with your personal information. EMAIL hello@resn.co.nz ADDRESS, NEW ZEALAND L7, 138-140 Wakefield Street, Te Aro, Wellington, 6011, NZ ADDRESS, NETHERLANDS Keizersgracht 174 1e verdieping 1016 DW, Amsterdam, Noord-Holland Netherlands What information we collect, use, and why We collect or use the following information for service updates, marketing purposes and to comply with legal requirements: Names and contact details Marketing preferences Location data IP addresses Website and app user journey information Records of consent, where appropriate LAWFUL BASES PART 1 Our lawful bases for collecting or using personal information for service updates or marketing purposes are: Legitimate Interest The provision and management of worldwide support services (e.g., IT)"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:45:00.065Z",
+  "elapsedMs": 8425
+}

@@ -1,0 +1,71 @@
+{
+  "id": "design-spells",
+  "name": "Design Spells",
+  "url": "https://designspells.com",
+  "category": "media",
+  "episode": 1,
+  "tier": "A",
+  "finalUrl": "https://designspells.com/",
+  "metrics": {
+    "title": "Design Spells · Design details that feel like magic",
+    "description": "Discover micro-interactions, easter eggs, and other seemingly extra design details that infuse life, personality, and fun back into the web.",
+    "lang": "en",
+    "colorScheme": "light",
+    "body": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(250, 250, 249)",
+      "textTransform": "none"
+    },
+    "h1": {
+      "fontFamily": "Fraunces, serif",
+      "fontSize": "96px",
+      "fontWeight": "300",
+      "lineHeight": "96px",
+      "letterSpacing": "-2.4px",
+      "color": "rgb(28, 25, 23)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "paragraph": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "lineHeight": "32px",
+      "letterSpacing": "-1.2px",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "Design details that feel like magic.",
+    "h2s": [],
+    "navItems": [
+      "Submit",
+      "Subscribe"
+    ],
+    "fonts": [
+      "Fraunces",
+      "Inter"
+    ],
+    "rootVars": {},
+    "textBlockWidth": 1472,
+    "paragraphWidth": 187,
+    "paragraphParentWidth": 398,
+    "estimatedMeasureCh": 23,
+    "hasCanvas": false,
+    "hasVideo": true,
+    "hasWebGL": true,
+    "sectionCount": 10,
+    "linkCount": 32,
+    "bodyText": "Submit Subscribe Design details that feel like magic. Mobile Desktop Interaction Easter Egg Skeuomorphic Fun Apple Animation 404 Motion Occasion Unique Dynamic Island Beautiful Button Tablet Confetti Transition 3D 356 Shopify Interactive skateboarding game in Shopify's BFCM 2026 site 355 Resend Real-time dashboard of Resend's emails sent over the BFCM weekend Sponsor Mobbin 354 Dia Swipe and hold to view tab history and navigate back on Dia 353 Google \"Shaken, not stirred\" easter egg when searching for \"Robert Pattinson\" on Google 352 Aave Ghost Pass animation on Aave 351 Instagram Super Like animation when holding down the like button on Instagram 350 One Year Day highlight morphs into the search bar in One Year 349 Notion Calendar What's new flow in Notion Calendar Design details that feel like magic. 🪄 Crafted with love by Chester & Duncan Spells Newsletter Sponsor Submit RSS © 2026 Design Spells"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:45:25.121Z",
+  "elapsedMs": 8665
+}

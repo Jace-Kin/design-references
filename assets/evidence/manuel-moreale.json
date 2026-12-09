@@ -1,0 +1,83 @@
+{
+  "id": "manuel-moreale",
+  "name": "Manuel Moreale",
+  "url": "https://manuelmoreale.com",
+  "category": "editorial",
+  "episode": 2,
+  "tier": "B",
+  "finalUrl": "https://manuelmoreale.com/thoughts/the-web-rss-and-the-illusion-of-control",
+  "metrics": {
+    "title": "The web, RSS, and the illusion of control – Manu",
+    "description": "There’s an interesting thread unfolding on the 32-bit Cafè forum revolving around private and public RSS, web content, AI scraping, control, and a …",
+    "lang": "en",
+    "colorScheme": "dark",
+    "body": {
+      "fontFamily": "Iowan, \"Iowan Old Style\", \"Iowan BT\", \"Palatino Linotype\", \"URW Palladio L\", P052, serif",
+      "fontSize": "19.62px",
+      "fontWeight": "400",
+      "lineHeight": "34.27px",
+      "letterSpacing": "normal",
+      "color": "rgb(71, 71, 71)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1": {
+      "fontFamily": "Iowan, \"Iowan Old Style\", \"Iowan BT\", \"Palatino Linotype\", \"URW Palladio L\", P052, serif",
+      "fontSize": "31.392px",
+      "fontWeight": "700",
+      "lineHeight": "47.088px",
+      "letterSpacing": "normal",
+      "color": "rgb(71, 71, 71)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "paragraph": {
+      "fontFamily": "Iowan, \"Iowan Old Style\", \"Iowan BT\", \"Palatino Linotype\", \"URW Palladio L\", P052, serif",
+      "fontSize": "19.62px",
+      "fontWeight": "400",
+      "lineHeight": "36.297px",
+      "letterSpacing": "normal",
+      "color": "rgb(71, 71, 71)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "The web, RSS, and the illusion of control",
+    "h2s": [
+      "What should you do next?",
+      "December's Thoughts"
+    ],
+    "navItems": [
+      "Private social networks\n\n4th",
+      "On design process\n\n3rd",
+      "Let people know\n\n27th",
+      "On Assholes\n\n25th",
+      "Re: Ben on Dying Indies\n\n23rd",
+      "Re: Dying Indies\n\n18th",
+      "Neat stats are neat\n\n17th",
+      "Friends with new sites\n\n15th",
+      "35 down, 9 more to go\n\n17th",
+      "Beginning at the end\n\n3rd",
+      "The life triangle\n\n28th",
+      "Mount Plauris\n\n6th"
+    ],
+    "fonts": [
+      "Iowan"
+    ],
+    "rootVars": {},
+    "textBlockWidth": 1600,
+    "paragraphWidth": 685,
+    "paragraphParentWidth": 1531,
+    "estimatedMeasureCh": 70,
+    "hasCanvas": false,
+    "hasVideo": false,
+    "hasWebGL": true,
+    "sectionCount": 0,
+    "linkCount": 729,
+    "bodyText": "The web, RSS, and the illusion of control There’s an interesting thread unfolding on the 32-bit Cafè forum revolving around private and public RSS, web content, AI scraping, control, and a series of other intertwined topics. I’m not going to summarise what has been said on that thread; the forum is public, you can go read it yourself. And you can even make an account and join the discussion if you think you can contribute to the conversation. The whole discussion started thanks to the existence of Discover. Discover is an interesting digital experiment because it blurs the line between two more traditional types of sites: a blogroll and an RSS reader. There’s an about page you can read to see how Brine has described this site, but basically this is his personal RSS reader, where he adds and removes feeds, as you’d normally do on an RSS reader, but it’s also publicly accessible. And because it’s publicly accessible, it naturally becomes a blogroll since it’s a collection of curated blogs he follows, and a curated collection of blogs is what a blogroll is. And since this is his own reader, he built a series of interesting tools inside of it, like filters and RSS mentions, which is an interesting take on webmentions. Now, this blog you’re reading right now is on Discover. Meaning, if you go on discover.brine.dev and you scroll down the list of posts, you might stumble on my content. And if you click on it, you can read my posts right there on his site. You can also follow a link that will take you here, or you can decide to subscribe to my RSS feed (I have a bunch of them actually, but that’s a post for another time). I’m totally fine with the fact you can read my post on his site, the same way I’m fine if you find my blog on Feedly, for example, and you read my post there"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:43:05.562Z",
+  "elapsedMs": 8488
+}

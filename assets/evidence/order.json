@@ -1,0 +1,79 @@
+{
+  "id": "order",
+  "name": "Order",
+  "url": "https://order.design",
+  "category": "studios",
+  "episode": 3,
+  "tier": "A",
+  "finalUrl": "https://order.design/",
+  "metrics": {
+    "title": "Order",
+    "description": "",
+    "lang": "en",
+    "colorScheme": "dark",
+    "body": {
+      "fontFamily": "\"Pitch Sans\", monospace",
+      "fontSize": "10px",
+      "fontWeight": "400",
+      "lineHeight": "14.5px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgb(20, 20, 20)",
+      "textTransform": "none"
+    },
+    "h1": {
+      "fontFamily": "\"Pitch Sans\", monospace",
+      "fontSize": "26px",
+      "fontWeight": "400",
+      "lineHeight": "31.85px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "paragraph": {
+      "fontFamily": "\"Pitch Sans\", monospace",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "lineHeight": "17.4px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "Order is a design office.\n\nOur approach is research-based, systematic, \nand practical.\n\nWe make useful work that lasts.",
+    "h2s": [
+      "Salt Lick on Salt Creek",
+      "Chapter",
+      "Sonny's Corner",
+      "Groove",
+      "Knoll",
+      "13 May, 2026",
+      "AidKit",
+      "Lyme Academy of Fine Arts",
+      "Schwartzapfel Holbrook",
+      "Plot"
+    ],
+    "navItems": [],
+    "fonts": [
+      "Pitch Sans",
+      "OrderArrow"
+    ],
+    "rootVars": {},
+    "textBlockWidth": 230,
+    "paragraphWidth": 230,
+    "paragraphParentWidth": 230,
+    "estimatedMeasureCh": 46,
+    "hasCanvas": false,
+    "hasVideo": false,
+    "hasWebGL": true,
+    "sectionCount": 0,
+    "linkCount": 556,
+    "bodyText": "work contact index otf change Salt Lick on Salt Creek Identity Packaging Website Chapter Identity Strategy Website Brand architecture Motion Sonny's Corner Identity Groove Identity Guidelines Knoll Identity Motion Guidelines 13 May, 2026 News Identity for Erupcja. Directed by Pete Ohs→. AidKit Identity Guidelines Website Lyme Academy of Fine Arts Identity Guidelines Campaign Schwartzapfel Holbrook Identity Website Guidelines Plot Naming Identity Website Frank Lloyd Wright Building Conservancy Identity Guidelines Illustration Work & Co Book Identity: Chermayeff & Geismar & Haviv Compact Edition Book REM Decaf Identity Packaging Website Brand Identification Manuals for Coca-Cola Book The Frick Collection Campaign Motion Celestial Bodies Identity Exhibition 24 April, 2025 News A new title from Offcuts→, PA200, includes our poster for The University of Tennessee Master's of Architecture programs. Make with Notion Identity Motion Guidelines Iconography Domaine Identity Guidelines Naming Strategy Typeface KGNU Identity Brand architecture Guidelines Sonic Duke Arts Identity Herman Miller Identity Motion Guidelines Washington Metropolitan Area Transit Authority Signage Guidelines American Landscapes Identity Exhibition 01 November, 2024 News Order collaborated with Ji Park→ to develop an interactive version of our Lichen Standard Clock→. Munson Identity Guidelines Naming Strategy Typeface Parks 2 Book Google Iconography Slave Play Titles 24 April, 2024 News Second Hand — a new book by Order co-founder, Jesse Reed, published by Vernacular→. Journal House Identity Typeface Guidelines Palisades Parks Conservancy Identity Guidelines The Giancarlo DiTrapano Foundation for Literature & the Arts Identity Website Guidelines Apple Guidelines Motion Collective Ten Identity Guidelines Web"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:45:06.434Z",
+  "elapsedMs": 8764
+}

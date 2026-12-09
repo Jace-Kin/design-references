@@ -1,0 +1,69 @@
+{
+  "id": "hoverstat",
+  "name": "Hoverstat.es",
+  "url": "https://www.hoverstat.es",
+  "category": "galleries",
+  "episode": 1,
+  "tier": "A",
+  "finalUrl": "https://www.hoverstat.es/",
+  "metrics": {
+    "title": "HOVERSTAT.ES | The home of alternative web-design.",
+    "description": "The home of alternative design, code and content on the world wide web.",
+    "lang": "en",
+    "colorScheme": "dark",
+    "body": {
+      "fontFamily": "Fakt, Helvetica, Arial, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "300",
+      "lineHeight": "19.6px",
+      "letterSpacing": "0.336px",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1": null,
+    "paragraph": {
+      "fontFamily": "Fakt, Helvetica, Arial, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "19.6px",
+      "letterSpacing": "0.336px",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "",
+    "h2s": [],
+    "navItems": [
+      "HOVERSTAT.ES",
+      "ARCHIVE",
+      "SUBMIT",
+      "?"
+    ],
+    "fonts": [
+      "Fakt"
+    ],
+    "rootVars": {
+      "--background": "#f1f1f1",
+      "--text-color": "#000",
+      "--btn-bg": "#d6d6d6",
+      "--btn-txt": "#000",
+      "--key-color": "#711bff"
+    },
+    "textBlockWidth": 1280,
+    "paragraphWidth": 385,
+    "paragraphParentWidth": 385,
+    "estimatedMeasureCh": 55,
+    "hasCanvas": false,
+    "hasVideo": true,
+    "hasWebGL": true,
+    "sectionCount": 0,
+    "linkCount": 62,
+    "bodyText": "HOVERSTAT.ESARCHIVESUBMIT? www.softlabor.biz 21 JUL 2026 www.softlabor.biz A soft fuzzy typography SVG animation to create an interaction that brings the words of this editorial for Soft Labor into focus when you decide to interact with them. CREDITS → OTHER MEANS 20 JUL 2026 xk.studio I lovely simple evolution to the timeline nav with playtime updates and scrollable video switching. 19 JUL 2026 tiger.exposed From scattered stacks to orderly list this portfolio for Tiger Dingsun exposes both personality and practice. 3 JUN 2026 www.oliverdupuy.com Lovely use of a hover-toggle effect, used architecturally across single landscape images on this site for Oliver Dupuy. 28 MAY 2026 andrewtrousdale.com Explore the career of Andrew Trousdale through this hybrid node and text interface, allowing you to uncover life’s hidden connections. 27 MAY 2026 lonalih.com A simple balanced one pager where the the content stacks like a Cairn, with random stone shapes and an SVG text distortion effect adding texture. 26 MAY 2026 muda.co A simple layout with a scroll reactive strech and squeeze menu follows your around this site for MUDA bring new meaning to an active state. 25 MAY 2026 www.erinfeeproductions.com A simple click-through contact sheet-style portfolio for E.F Productions that contains some charming movements, from a ripple in the project row hover to the warpy typographic logo. 18 MAY 2026 www.serenacongiu.com A calm and soft portfolio for Milan-based makeup artist Serena Congiu, featuring a tactile scale scroll and simple navigation that blends into the background on the project view. 17 MAY 2026 www.anygivenmoment.co A dial navigation that lets you tick through the projects Any Given Moment, giving the site a luxurious, mechanical feel. 8 JAN 2026 www.anaiis.world anaiis prese"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:42:37.501Z",
+  "elapsedMs": 7814
+}

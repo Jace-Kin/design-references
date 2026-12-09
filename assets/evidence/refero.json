@@ -1,0 +1,74 @@
+{
+  "id": "refero",
+  "name": "Refero",
+  "url": "https://refero.design",
+  "category": "galleries",
+  "episode": 1,
+  "tier": "A",
+  "finalUrl": "https://refero.design/",
+  "metrics": {
+    "title": "Refero — UI/UX Design Inspiration for Your Next Project",
+    "description": "The largest collection of UI/UX references and design inspiration for web and iOS. Explore tens of thousands of screenshots with advanced search capabilities",
+    "lang": "en",
+    "colorScheme": "light",
+    "body": {
+      "fontFamily": "Base-Variable, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "lineHeight": "24px",
+      "letterSpacing": "-0.32px",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "textTransform": "none"
+    },
+    "h1": {
+      "fontFamily": "Title, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif",
+      "fontSize": "50px",
+      "fontWeight": "400",
+      "lineHeight": "60px",
+      "letterSpacing": "-1px",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "paragraph": {
+      "fontFamily": "Title, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif",
+      "fontSize": "40px",
+      "fontWeight": "400",
+      "lineHeight": "48px",
+      "letterSpacing": "-0.8px",
+      "color": "rgb(19, 21, 27)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "Design Research for the AI Era",
+    "h2s": [
+      "Page Types",
+      "Flows",
+      "UX Patterns",
+      "UI Elements",
+      "Sites"
+    ],
+    "navItems": [],
+    "fonts": [
+      "Base-Variable",
+      "Title"
+    ],
+    "rootVars": {},
+    "textBlockWidth": 512,
+    "paragraphWidth": 512,
+    "paragraphParentWidth": 512,
+    "estimatedMeasureCh": 64,
+    "hasCanvas": false,
+    "hasVideo": false,
+    "hasWebGL": true,
+    "sectionCount": 0,
+    "linkCount": 98,
+    "bodyText": "New research Web apps iOS apps Styles Pricing Connect MCP Figma Plugin Log In/Sign Up Connect MCP Design Research for the AI Era Real product screens, flows, and patterns to help designers, builders and AI make better design decisions. Meet new research mode Describe your task, get analysis, references, and reasoning back. Research mode Web apps iOS apps Styles Popular Inspiration Onboarding Workflows AI SaaS product landing pages SaaS landing pages with product screenshots Search results with filter sidebars Social media publishing dashboards Login screens with SSO and password reset Product detail pages with ratings and reviews Product Hunt 4.9 16 reviews Page Types DashboardProduct Page & LandingPaywall & SubscriptionLog InProduct DetailsProfile & Account404 PageCatalog PageBlogAboutCareersContactsDevelopers PageIntegration PageMedia Kit More Dashboard Screens Flows Signing Up & OnboardingLogging InSubscribingAdding to CartAdding & CreatingChatting & MessagingEditingDeleting AccountResetting PasswordBookingMoney TransferringPersonalizing & CustomizingMedia EditingDesign EditingUploading & Downloading More Signing Up & Onboarding Flows UX Patterns TestimonialsFilter & SortingReviews & RatingStatsSearchingChecklist & To DoBilling & PlansPayment MethodDark ModeMoney TransferShoppingTrial & FreemiumActivity & Notification FeedArticle & TextAudio Player More Testimonials Screens UI Elements Dialog & Modal WindowCards & TilesColor PickerMapTableTabsSkeletonIllustrationLine & Bar ChartFooterNavigation BarSidebar & DrawerToolbar3d IllustrationAnimation More Dialog & Modal Window Screens Sites AI ToolBooksBusinessCollaboration ToolsCommunication ToolsDesign & Media EditingDevelopment ToolsEducationElectronic & DevicesEntertainmentFinanceFitnessFood & DrinkFood DeliveryFundrai"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:42:36.493Z",
+  "elapsedMs": 9305
+}

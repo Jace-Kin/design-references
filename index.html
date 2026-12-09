@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>设计参考 70 站 · 索引</title>
+<style>
+:root{--paper:#f6f4ef;--ink:#171717;--mute:#6f6a61;--line:#d8d2c4;--accent:#c8452d;--card:#fbfaf6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft YaHei","Noto Sans SC",sans-serif;line-height:1.6}
+header{padding:56px 5vw 28px;border-bottom:1px solid var(--line)}
+.kicker{font-family:Consolas,monospace;font-size:13px;letter-spacing:.12em;color:var(--accent);text-transform:uppercase}
+h1{font-family:"STSong","SimSun",serif;font-size:clamp(40px,6vw,84px);line-height:1.05;margin:14px 0 10px;font-weight:600}
+.sub{max-width:760px;color:var(--mute);font-size:17px}
+.stats{display:flex;gap:28px;margin-top:26px;font-family:Consolas,monospace;font-size:13px;color:var(--mute)}
+.stats b{display:block;color:var(--ink);font-size:22px;font-family:"STSong",serif}
+.controls{position:sticky;top:0;z-index:5;background:rgba(246,244,239,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:14px 5vw;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+button{font:inherit;font-size:13px;padding:7px 12px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;cursor:pointer}
+button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+input{font:inherit;font-size:14px;padding:8px 12px;border:1px solid var(--line);background:var(--card);border-radius:999px;min-width:220px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;padding:28px 5vw 80px}
+.card{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(23,23,23,.08)}
+.shot{aspect-ratio:16/10;overflow:hidden;background:#e9e4d8;border-bottom:1px solid var(--line)}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.meta{display:flex;justify-content:space-between;align-items:center;padding:12px 16px 0;font-family:Consolas,monospace;font-size:11px;letter-spacing:.06em;color:var(--mute);text-transform:uppercase}
+.meta b{color:var(--accent)}
+h3{font-family:"STSong","SimSun",serif;font-size:25px;line-height:1.2;margin:8px 16px 4px;font-weight:600}
+.card p{font-size:14px;color:var(--mute);margin:0 16px 12px;line-height:1.55}
+.url{font-family:Consolas,monospace;font-size:11px;color:var(--mute);padding:0 16px 16px}
+footer{padding:24px 5vw 60px;border-top:1px solid var(--line);color:var(--mute);font-size:13px;font-family:Consolas,monospace}
+@media(max-width:600px){header{padding-top:36px}.stats{gap:18px;flex-wrap:wrap}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">Design References / 70 Sites</div>
+  <h1>设计参考 70 站</h1>
+  <p class="sub">七类国际参考站，逐一实测字号、栏宽、字体栈与动效线索。每站 800–1200 字深度分析，三集视频配套。点卡片直达原站。</p>
+  <div class="stats">
+    <div><b>70</b>站点</div>
+    <div><b>7</b>类别</div>
+    <div><b>3</b>视频集</div>
+    <div><b>57,673</b>汉字</div>
+  </div>
+</header>
+<div class="controls">
+  <button class="on" data-filter="all">全部</button>
+  <button data-filter="ep:1">EP1 灵感</button>
+  <button data-filter="ep:2">EP2 编辑</button>
+  <button data-filter="ep:3">EP3 产品</button>
+  <button data-filter="cat:galleries">画廊</button>
+  <button data-filter="cat:editorial">编辑</button>
+  <button data-filter="cat:typography">字体</button>
+  <button data-filter="cat:magazines">杂志</button>
+  <button data-filter="cat:product">产品</button>
+  <button data-filter="cat:studios">工作室</button>
+  <button data-filter="cat:motion">动效</button>
+  <input id="q" type="search" placeholder="搜索站点或关键词…">
+</div>
+<main class="grid" id="grid">
+<a class="card" href="https://www.awwwards.com" target="_blank" rel="noopener" data-cat="galleries" data-ep="1" data-tier="S" data-name="awwwards 奖项制画廊，工艺与视觉冲击的风向标，噪声大但样本最全。">
+  <div class="shot"><img src="assets/screenshots/awwwards.jpg" loading="lazy" alt="Awwwards 首屏截图"></div>
+  <div class="meta"><span>画廊与灵感库</span><span>EP1</span><b>S</b></div>
+  <h3>Awwwards</h3>
+  <p>奖项制画廊，工艺与视觉冲击的风向标，噪声大但样本最全。</p>
+  <div class="url">www.awwwards.com ↗</div>
+</a>
+<a class="card" href="https://godly.website" target="_blank" rel="noopener" data-cat="galleries" data-ep="1" data-tier="A" data-name="godly 每周只收少量站，品味向精选，适合快速建立判断。">
+  <div class="shot"><img src="assets/screenshots/godly.jpg" loading="lazy" alt="Godly 首屏截图"></div>
+  <div class="meta"><span>画廊与灵感库</span><span>EP1</span><b>A</b></div>
+  <h3>Godly</h3>
+  <p>每周只收少量站，品味向精选，适合快速建立判断。</p>
+  <div class="url">godly.website ↗</div>
+</a>
+<a class="card" href="https://www.siteinspire.com" target="_blank" rel="noopener" data-cat="galleries" data-ep="1" data-tier="A" data-name="siteinspire 可按 minimal、grid、unusual layout 筛选的版式样本库。">
+  <div class="shot"><img src="assets/screenshots/siteinspire.jpg" loading="lazy" alt="SiteInspire 首屏截图"></div>
+  <div class="meta"><span>画廊与灵感库</span><span>EP1</span><b>A</b></div>
+  <h3>SiteInspire</h3>
+  <p>可按 Minimal、Grid、Unusual Layout 筛选的版式样本库。</p>
+  <div class="url">www.siteinspire.com ↗</div>
+</a>
+<a class="card" href="https://minimal.gallery" target="_blank" rel="noopener" data-cat="galleries" data-ep="1" data-tier="A" data-name="minimal gallery 只收极简站，做克制风格时的第一站。">
+  <div class="shot"><img src="assets/screenshots/minimal-gallery.jpg" loading="lazy" alt="Minimal Gallery 首屏截图"></div>
+  <div class="meta"><span>画廊与灵感库</span><span>EP1</span><b>A</b></div>
+  <h3>Minimal Gallery</h3>
+  <p>只收极简站，做克制风格时的第一站。</p>
+  <div class="url">minimal.gallery ↗</div>
+</a>
+<a class="card" href="https://httpster.net" target="_blank" rel="noopener" data-cat="galleries" data-ep="1" data-tier="A" data-name="httpster 更字体驱动、更生猛的选品，平衡 awwwards 的商业味。">
+  <div class="shot"><img src="assets/screenshots/httpster.jpg" loading="lazy" alt="Httpster 首屏截图"></div>
+  <div class="meta"><span>画廊与灵感库</span><span>EP1</span><b>A</b></div>
+  <h3>Httpster</h3>
+  <p>更字体驱动、更生猛的选品，平衡 Awwwards 的商业味。</p>
+  <div class="url">httpster.net ↗</div>
+</a>
+<a class="card" href="https://land-book.com" target="_blank" rel="noopener" data-cat="galleries" data-ep="1" data-tier="B" data-name="land-book 按行业筛选落地页，找 section 结构最快。">
+  <div class="shot"><img src="assets/screenshots/land-book.jpg" loading="lazy" alt="Land-book 首屏截图"></div>
+  <div class="meta"><span>画廊与灵感库</span><span>EP1</span><b>B</b></div>
+  <h3>Land-book</h3>
+  <p>按行业筛选落地页，找 section 结构最快。</p>
+  <div class="url">land-book.com ↗</div>
+</a>
+<a class="card" href="https://mobbin.com" target="_blank" rel="noopener" data-cat="galleries" data-ep="1" data-tier="A" data-name="mobbin 真实产品界面截图库，看组件与间距的实际值。">
+  <div class="shot"><img src="assets/screenshots/mobbin.jpg" loading="lazy" alt="Mobbin 首屏截图"></div>
+  <div class="meta"><span>画廊与灵感库</span><span>EP1</span><b>A</b></div>
+  <h3>Mobbin</h3>
+  <p>真实产品界面截图库，看组件与间距的实际值。</p>
+  <div class="url">mobbin.com ↗</div>
+</a>
+<a class="card" href="https://refero.design" target="_blank" rel="noopener" data-cat="galleries" data-ep="1" data-tier="A" data-name="refero 产品页面与流程拆解，适合找界面模式。">
+  <div class="shot"><img src="assets/screenshots/refero.jpg" loading="lazy" alt="Refero 首屏截图"></div>
+  <div class="meta"><span>画廊与灵感库</span><span>EP1</span><b>A</b></div>
+  <h3>Refero</h3>
+  <p>产品页面与流程拆解，适合找界面模式。</p>
+  <div class="url">refero.design ↗</div>
+</a>
+<a class="card" href="https://www.hoverstat.es" target="_blank" rel="noopener" data-cat="galleries" data-ep="1" data-tier="A" data-name="hoverstat.es 另类/实验站策展，专收怪但成立的设计。">
+  <div class="shot"><img src="assets/screenshots/hoverstat.jpg" loading="lazy" alt="Hoverstat.es 首屏截图"></div>
+  <div class="meta"><span>画廊与灵感库</span><span>EP1</span><b>A</b></div>
+  <h3>Hoverstat.es</h3>
+  <p>另类/实验站策展，专收怪但成立的设计。</p>
+  <div class="url">www.hoverstat.es ↗</div>
+</a>
+<a class="card" href="https://www.cosmos.so" target="_blank" rel="noopener" data-cat="galleries" data-ep="1" data-tier="B" data-name="cosmos 视觉灵感收集平台，可按颜色检索。">
+  <div class="shot"><img src="assets/screenshots/cosmos.jpg" loading="lazy" alt="Cosmos 首屏截图"></div>
+  <div class="meta"><span>画廊与灵感库</span><span>EP1</span><b>B</b></div>
+  <h3>Cosmos</h3>
+  <p>视觉灵感收集平台，可按颜色检索。</p>
+  <div class="url">www.cosmos.so ↗</div>
+</a>
+<a class="card" href="https://savee.it" target="_blank" rel="noopener" data-cat="galleries" data-ep="1" data-tier="B" data-name="savee 平面、字体、品牌向的参考收集。">
+  <div class="shot"><img src="assets/screenshots/savee.jpg" loading="lazy" alt="Savee 首屏截图"></div>
+  <div class="meta"><span>画廊与灵感库</span><span>EP1</span><b>B</b></div>
+  <h3>Savee</h3>
+  <p>平面、字体、品牌向的参考收集。</p>
+  <div class="url">savee.it ↗</div>
+</a>
+<a class="card" href="https://brutalistwebsites.com" target="_blank" rel="noopener" data-cat="galleries" data-ep="1" data-tier="B" data-name="brutalist websites 粗野主义网页档案，看反网格与原生 html 的力量。">
+  <div class="shot"><img src="assets/screenshots/brutalist-websites.jpg" loading="lazy" alt="Brutalist Websites 首屏截图"></div>
+  <div class="meta"><span>画廊与灵感库</span><span>EP1</span><b>B</b></div>
+  <h3>Brutalist Websites</h3>
+  <p>粗野主义网页档案，看反网格与原生 HTML 的力量。</p>
+  <div class="url">brutalistwebsites.com ↗</div>
+</a>
+<a class="card" href="https://siiimple.com" target="_blank" rel="noopener" data-cat="galleries" data-ep="1" data-tier="C" data-name="siiimple 极简站聚合，量少但风格统一。">
+  <div class="shot"><img src="assets/screenshots/siiimple.jpg" loading="lazy" alt="Siiimple 首屏截图"></div>
+  <div class="meta"><span>画廊与灵感库</span><span>EP1</span><b>C</b></div>
+  <h3>Siiimple</h3>
+  <p>极简站聚合，量少但风格统一。</p>
+  <div class="url">siiimple.com ↗</div>
+</a>
+<a class="card" href="https://unsection.com" target="_blank" rel="noopener" data-cat="galleries" data-ep="1" data-tier="B" data-name="unsection 单区块截图层，按 section 找版式。">
+  <div class="shot"><img src="assets/screenshots/unsection.jpg" loading="lazy" alt="Unsection 首屏截图"></div>
+  <div class="meta"><span>画廊与灵感库</span><span>EP1</span><b>B</b></div>
+  <h3>Unsection</h3>
+  <p>单区块截图层，按 section 找版式。</p>
+  <div class="url">unsection.com ↗</div>
+</a>
+<a class="card" href="https://craigmod.com" target="_blank" rel="noopener" data-cat="editorial" data-ep="2" data-tier="S" data-name="craig mod 长文编辑设计标杆，图文节奏与特刊式专题。">
+  <div class="shot"><img src="assets/screenshots/craig-mod.jpg" loading="lazy" alt="Craig Mod 首屏截图"></div>
+  <div class="meta"><span>编辑型个人站</span><span>EP2</span><b>S</b></div>
+  <h3>Craig Mod</h3>
+  <p>长文编辑设计标杆，图文节奏与特刊式专题。</p>
+  <div class="url">craigmod.com ↗</div>
+</a>
+<a class="card" href="https://robinrendle.com" target="_blank" rel="noopener" data-cat="editorial" data-ep="2" data-tier="A" data-name="robin rendle 字体排印随笔，标题与正文层级干净。">
+  <div class="shot"><img src="assets/screenshots/robin-rendle.jpg" loading="lazy" alt="Robin Rendle 首屏截图"></div>
+  <div class="meta"><span>编辑型个人站</span><span>EP2</span><b>A</b></div>
+  <h3>Robin Rendle</h3>
+  <p>字体排印随笔，标题与正文层级干净。</p>
+  <div class="url">robinrendle.com ↗</div>
+</a>
+<a class="card" href="https://maggieappleton.com" target="_blank" rel="noopener" data-cat="editorial" data-ep="2" data-tier="A" data-name="maggie appleton 数字花园式布局，笔记卡片与长文混排。">
+  <div class="shot"><img src="assets/screenshots/maggie-appleton.jpg" loading="lazy" alt="Maggie Appleton 首屏截图"></div>
+  <div class="meta"><span>编辑型个人站</span><span>EP2</span><b>A</b></div>
+  <h3>Maggie Appleton</h3>
+  <p>数字花园式布局，笔记卡片与长文混排。</p>
+  <div class="url">maggieappleton.com ↗</div>
+</a>
+<a class="card" href="https://stephango.com" target="_blank" rel="noopener" data-cat="editorial" data-ep="2" data-tier="A" data-name="steph ango 极简个人站，字号、行高、留白极精确。">
+  <div class="shot"><img src="assets/screenshots/steph-ango.jpg" loading="lazy" alt="Steph Ango 首屏截图"></div>
+  <div class="meta"><span>编辑型个人站</span><span>EP2</span><b>A</b></div>
+  <h3>Steph Ango</h3>
+  <p>极简个人站，字号、行高、留白极精确。</p>
+  <div class="url">stephango.com ↗</div>
+</a>
+<a class="card" href="https://manuelmoreale.com" target="_blank" rel="noopener" data-cat="editorial" data-ep="2" data-tier="B" data-name="manuel moreale 小体量日常写作的排版样本。">
+  <div class="shot"><img src="assets/screenshots/manuel-moreale.jpg" loading="lazy" alt="Manuel Moreale 首屏截图"></div>
+  <div class="meta"><span>编辑型个人站</span><span>EP2</span><b>B</b></div>
+  <h3>Manuel Moreale</h3>
+  <p>小体量日常写作的排版样本。</p>
+  <div class="url">manuelmoreale.com ↗</div>
+</a>
+<a class="card" href="https://gwern.net" target="_blank" rel="noopener" data-cat="editorial" data-ep="2" data-tier="A" data-name="gwern 超长文的导航、sidenote 与目录体系。">
+  <div class="shot"><img src="assets/screenshots/gwern.jpg" loading="lazy" alt="Gwern 首屏截图"></div>
+  <div class="meta"><span>编辑型个人站</span><span>EP2</span><b>A</b></div>
+  <h3>Gwern</h3>
+  <p>超长文的导航、sidenote 与目录体系。</p>
+  <div class="url">gwern.net ↗</div>
+</a>
+<a class="card" href="https://ciechanow.ski" target="_blank" rel="noopener" data-cat="editorial" data-ep="2" data-tier="S" data-name="bartosz ciechanowski 交互式讲解长文，文章即体验。">
+  <div class="shot"><img src="assets/screenshots/ciechanowski.jpg" loading="lazy" alt="Bartosz Ciechanowski 首屏截图"></div>
+  <div class="meta"><span>编辑型个人站</span><span>EP2</span><b>S</b></div>
+  <h3>Bartosz Ciechanowski</h3>
+  <p>交互式讲解长文，文章即体验。</p>
+  <div class="url">ciechanow.ski ↗</div>
+</a>
+<a class="card" href="https://increment.com" target="_blank" rel="noopener" data-cat="editorial" data-ep="2" data-tier="A" data-name="increment 杂志式专题，已停刊但版式仍可学。">
+  <div class="shot"><img src="assets/screenshots/increment.jpg" loading="lazy" alt="Increment 首屏截图"></div>
+  <div class="meta"><span>编辑型个人站</span><span>EP2</span><b>A</b></div>
+  <h3>Increment</h3>
+  <p>杂志式专题，已停刊但版式仍可学。</p>
+  <div class="url">increment.com ↗</div>
+</a>
+<a class="card" href="https://pudding.cool" target="_blank" rel="noopener" data-cat="editorial" data-ep="2" data-tier="A" data-name="the pudding 数据叙事与滚动编排。">
+  <div class="shot"><img src="assets/screenshots/pudding.jpg" loading="lazy" alt="The Pudding 首屏截图"></div>
+  <div class="meta"><span>编辑型个人站</span><span>EP2</span><b>A</b></div>
+  <h3>The Pudding</h3>
+  <p>数据叙事与滚动编排。</p>
+  <div class="url">pudding.cool ↗</div>
+</a>
+<a class="card" href="https://frankchimero.com" target="_blank" rel="noopener" data-cat="editorial" data-ep="2" data-tier="A" data-name="frank chimero 编辑式个人站，文章页就是设计作品。">
+  <div class="shot"><img src="assets/screenshots/frank-chimero.jpg" loading="lazy" alt="Frank Chimero 首屏截图"></div>
+  <div class="meta"><span>编辑型个人站</span><span>EP2</span><b>A</b></div>
+  <h3>Frank Chimero</h3>
+  <p>编辑式个人站，文章页就是设计作品。</p>
+  <div class="url">frankchimero.com ↗</div>
+</a>
+<a class="card" href="https://www.subtraction.com" target="_blank" rel="noopener" data-cat="editorial" data-ep="2" data-tier="B" data-name="khoi vinh 设计评论与个人写作，克制耐读。">
+  <div class="shot"><img src="assets/screenshots/khoi-vinh.jpg" loading="lazy" alt="Khoi Vinh 首屏截图"></div>
+  <div class="meta"><span>编辑型个人站</span><span>EP2</span><b>B</b></div>
+  <h3>Khoi Vinh</h3>
+  <p>设计评论与个人写作，克制耐读。</p>
+  <div class="url">www.subtraction.com ↗</div>
+</a>
+<a class="card" href="https://paco.me" target="_blank" rel="noopener" data-cat="editorial" data-ep="2" data-tier="B" data-name="paco coursey 极简个人站，留白与字号控制。">
+  <div class="shot"><img src="assets/screenshots/paco-coursey.jpg" loading="lazy" alt="Paco Coursey 首屏截图"></div>
+  <div class="meta"><span>编辑型个人站</span><span>EP2</span><b>B</b></div>
+  <h3>Paco Coursey</h3>
+  <p>极简个人站，留白与字号控制。</p>
+  <div class="url">paco.me ↗</div>
+</a>
+<a class="card" href="https://shud.in" target="_blank" rel="noopener" data-cat="editorial" data-ep="2" data-tier="B" data-name="shu ding 字体驱动、几乎无装饰的个人站。">
+  <div class="shot"><img src="assets/screenshots/shu-ding.jpg" loading="lazy" alt="Shu Ding 首屏截图"></div>
+  <div class="meta"><span>编辑型个人站</span><span>EP2</span><b>B</b></div>
+  <h3>Shu Ding</h3>
+  <p>字体驱动、几乎无装饰的个人站。</p>
+  <div class="url">shud.in ↗</div>
+</a>
+<a class="card" href="https://paulstamatiou.com" target="_blank" rel="noopener" data-cat="editorial" data-ep="2" data-tier="B" data-name="paul stamatiou 摄影与长文混排，图片叙事。">
+  <div class="shot"><img src="assets/screenshots/paul-stamatiou.jpg" loading="lazy" alt="Paul Stamatiou 首屏截图"></div>
+  <div class="meta"><span>编辑型个人站</span><span>EP2</span><b>B</b></div>
+  <h3>Paul Stamatiou</h3>
+  <p>摄影与长文混排，图片叙事。</p>
+  <div class="url">paulstamatiou.com ↗</div>
+</a>
+<a class="card" href="https://www.typewolf.com" target="_blank" rel="noopener" data-cat="typography" data-ep="2" data-tier="A" data-name="typewolf 字体搭配与字号层级参考。">
+  <div class="shot"><img src="assets/screenshots/typewolf.jpg" loading="lazy" alt="Typewolf 首屏截图"></div>
+  <div class="meta"><span>字体与排印</span><span>EP2</span><b>A</b></div>
+  <h3>Typewolf</h3>
+  <p>字体搭配与字号层级参考。</p>
+  <div class="url">www.typewolf.com ↗</div>
+</a>
+<a class="card" href="https://practicaltypography.com" target="_blank" rel="noopener" data-cat="typography" data-ep="2" data-tier="A" data-name="practical typography 行宽、行高、字号比例的规则速查。">
+  <div class="shot"><img src="assets/screenshots/practical-typography.jpg" loading="lazy" alt="Practical Typography 首屏截图"></div>
+  <div class="meta"><span>字体与排印</span><span>EP2</span><b>A</b></div>
+  <h3>Practical Typography</h3>
+  <p>行宽、行高、字号比例的规则速查。</p>
+  <div class="url">practicaltypography.com ↗</div>
+</a>
+<a class="card" href="https://www.grillitype.com" target="_blank" rel="noopener" data-cat="typography" data-ep="2" data-tier="S" data-name="grilli type 字体样张页就是版式课，超大字号与网格。">
+  <div class="shot"><img src="assets/screenshots/grilli-type.jpg" loading="lazy" alt="Grilli Type 首屏截图"></div>
+  <div class="meta"><span>字体与排印</span><span>EP2</span><b>S</b></div>
+  <h3>Grilli Type</h3>
+  <p>字体样张页就是版式课，超大字号与网格。</p>
+  <div class="url">www.grillitype.com ↗</div>
+</a>
+<a class="card" href="https://klim.co.nz" target="_blank" rel="noopener" data-cat="typography" data-ep="2" data-tier="S" data-name="klim type foundry 极克制的编辑风，fonts in use 是真实项目库。">
+  <div class="shot"><img src="assets/screenshots/klim.jpg" loading="lazy" alt="Klim Type Foundry 首屏截图"></div>
+  <div class="meta"><span>字体与排印</span><span>EP2</span><b>S</b></div>
+  <h3>Klim Type Foundry</h3>
+  <p>极克制的编辑风，Fonts in use 是真实项目库。</p>
+  <div class="url">klim.co.nz ↗</div>
+</a>
+<a class="card" href="https://abcdinamo.com" target="_blank" rel="noopener" data-cat="typography" data-ep="2" data-tier="A" data-name="dinamo 瑞士式系统化设计，变量字体动态演示。">
+  <div class="shot"><img src="assets/screenshots/dinamo.jpg" loading="lazy" alt="Dinamo 首屏截图"></div>
+  <div class="meta"><span>字体与排印</span><span>EP2</span><b>A</b></div>
+  <h3>Dinamo</h3>
+  <p>瑞士式系统化设计，变量字体动态演示。</p>
+  <div class="url">abcdinamo.com ↗</div>
+</a>
+<a class="card" href="https://www.pangrampangram.com" target="_blank" rel="noopener" data-cat="typography" data-ep="2" data-tier="A" data-name="pangram pangram 实验、年轻，样张视觉冲击力强。">
+  <div class="shot"><img src="assets/screenshots/pangram-pangram.jpg" loading="lazy" alt="Pangram Pangram 首屏截图"></div>
+  <div class="meta"><span>字体与排印</span><span>EP2</span><b>A</b></div>
+  <h3>Pangram Pangram</h3>
+  <p>实验、年轻，样张视觉冲击力强。</p>
+  <div class="url">www.pangrampangram.com ↗</div>
+</a>
+<a class="card" href="https://commercialtype.com" target="_blank" rel="noopener" data-cat="typography" data-ep="2" data-tier="B" data-name="commercial type 老牌厂牌的严谨样张，适合看字号阶。">
+  <div class="shot"><img src="assets/screenshots/commercial-type.jpg" loading="lazy" alt="Commercial Type 首屏截图"></div>
+  <div class="meta"><span>字体与排印</span><span>EP2</span><b>B</b></div>
+  <h3>Commercial Type</h3>
+  <p>老牌厂牌的严谨样张，适合看字号阶。</p>
+  <div class="url">commercialtype.com ↗</div>
+</a>
+<a class="card" href="https://www.thetype.com" target="_blank" rel="noopener" data-cat="typography" data-ep="2" data-tier="A" data-name="the type 中文语境下的字体排印评论，版式与内容俱佳。">
+  <div class="shot"><img src="assets/screenshots/the-type.jpg" loading="lazy" alt="The Type 首屏截图"></div>
+  <div class="meta"><span>字体与排印</span><span>EP2</span><b>A</b></div>
+  <h3>The Type</h3>
+  <p>中文语境下的字体排印评论，版式与内容俱佳。</p>
+  <div class="url">www.thetype.com ↗</div>
+</a>
+<a class="card" href="https://fontsinuse.com" target="_blank" rel="noopener" data-cat="typography" data-ep="2" data-tier="A" data-name="fonts in use 真实场景里的字体搭配，可按行业与媒介筛。">
+  <div class="shot"><img src="assets/screenshots/fonts-in-use.jpg" loading="lazy" alt="Fonts In Use 首屏截图"></div>
+  <div class="meta"><span>字体与排印</span><span>EP2</span><b>A</b></div>
+  <h3>Fonts In Use</h3>
+  <p>真实场景里的字体搭配，可按行业与媒介筛。</p>
+  <div class="url">fontsinuse.com ↗</div>
+</a>
+<a class="card" href="https://worksinprogress.co" target="_blank" rel="noopener" data-cat="magazines" data-ep="2" data-tier="S" data-name="works in progress 长文杂志编排，专题、书评、目录的节奏。">
+  <div class="shot"><img src="assets/screenshots/works-in-progress.jpg" loading="lazy" alt="Works in Progress 首屏截图"></div>
+  <div class="meta"><span>独立杂志</span><span>EP2</span><b>S</b></div>
+  <h3>Works in Progress</h3>
+  <p>长文杂志编排，专题、书评、目录的节奏。</p>
+  <div class="url">worksinprogress.co ↗</div>
+</a>
+<a class="card" href="https://press.stripe.com" target="_blank" rel="noopener" data-cat="magazines" data-ep="2" data-tier="S" data-name="stripe press 书籍详情页即产品页范本，一套设计语言贯穿。">
+  <div class="shot"><img src="assets/screenshots/stripe-press.jpg" loading="lazy" alt="Stripe Press 首屏截图"></div>
+  <div class="meta"><span>独立杂志</span><span>EP2</span><b>S</b></div>
+  <h3>Stripe Press</h3>
+  <p>书籍详情页即产品页范本，一套设计语言贯穿。</p>
+  <div class="url">press.stripe.com ↗</div>
+</a>
+<a class="card" href="https://www.noemamag.com" target="_blank" rel="noopener" data-cat="magazines" data-ep="2" data-tier="A" data-name="noema 专题 art direction，图像与标题的咬合。">
+  <div class="shot"><img src="assets/screenshots/noema.jpg" loading="lazy" alt="Noema 首屏截图"></div>
+  <div class="meta"><span>独立杂志</span><span>EP2</span><b>A</b></div>
+  <h3>Noema</h3>
+  <p>专题 art direction，图像与标题的咬合。</p>
+  <div class="url">www.noemamag.com ↗</div>
+</a>
+<a class="card" href="https://publicdomainreview.org" target="_blank" rel="noopener" data-cat="magazines" data-ep="2" data-tier="A" data-name="public domain review 档案图像与排版结合，essay 页尤其好。">
+  <div class="shot"><img src="assets/screenshots/public-domain-review.jpg" loading="lazy" alt="Public Domain Review 首屏截图"></div>
+  <div class="meta"><span>独立杂志</span><span>EP2</span><b>A</b></div>
+  <h3>Public Domain Review</h3>
+  <p>档案图像与排版结合，essay 页尤其好。</p>
+  <div class="url">publicdomainreview.org ↗</div>
+</a>
+<a class="card" href="https://www.quantamagazine.org" target="_blank" rel="noopener" data-cat="magazines" data-ep="2" data-tier="A" data-name="quanta 科学插画、信息图与正文的配比。">
+  <div class="shot"><img src="assets/screenshots/quanta.jpg" loading="lazy" alt="Quanta 首屏截图"></div>
+  <div class="meta"><span>独立杂志</span><span>EP2</span><b>A</b></div>
+  <h3>Quanta</h3>
+  <p>科学插画、信息图与正文的配比。</p>
+  <div class="url">www.quantamagazine.org ↗</div>
+</a>
+<a class="card" href="https://thecreativeindependent.com" target="_blank" rel="noopener" data-cat="magazines" data-ep="2" data-tier="B" data-name="the creative independent 访谈类长文版式，标题与引文处理。">
+  <div class="shot"><img src="assets/screenshots/creative-independent.jpg" loading="lazy" alt="The Creative Independent 首屏截图"></div>
+  <div class="meta"><span>独立杂志</span><span>EP2</span><b>B</b></div>
+  <h3>The Creative Independent</h3>
+  <p>访谈类长文版式，标题与引文处理。</p>
+  <div class="url">thecreativeindependent.com ↗</div>
+</a>
+<a class="card" href="https://stripe.com" target="_blank" rel="noopener" data-cat="product" data-ep="3" data-tier="S" data-name="stripe 网格、渐变、文档排版，工程与设计平衡。">
+  <div class="shot"><img src="assets/screenshots/stripe.jpg" loading="lazy" alt="Stripe 首屏截图"></div>
+  <div class="meta"><span>产品与品牌</span><span>EP3</span><b>S</b></div>
+  <h3>Stripe</h3>
+  <p>网格、渐变、文档排版，工程与设计平衡。</p>
+  <div class="url">stripe.com ↗</div>
+</a>
+<a class="card" href="https://linear.app" target="_blank" rel="noopener" data-cat="product" data-ep="3" data-tier="S" data-name="linear 暗色 ui 与微动效的精度标杆。">
+  <div class="shot"><img src="assets/screenshots/linear.jpg" loading="lazy" alt="Linear 首屏截图"></div>
+  <div class="meta"><span>产品与品牌</span><span>EP3</span><b>S</b></div>
+  <h3>Linear</h3>
+  <p>暗色 UI 与微动效的精度标杆。</p>
+  <div class="url">linear.app ↗</div>
+</a>
+<a class="card" href="https://vercel.com" target="_blank" rel="noopener" data-cat="product" data-ep="3" data-tier="A" data-name="vercel 极简几何与字号阶的克制用法。">
+  <div class="shot"><img src="assets/screenshots/vercel.jpg" loading="lazy" alt="Vercel 首屏截图"></div>
+  <div class="meta"><span>产品与品牌</span><span>EP3</span><b>A</b></div>
+  <h3>Vercel</h3>
+  <p>极简几何与字号阶的克制用法。</p>
+  <div class="url">vercel.com ↗</div>
+</a>
+<a class="card" href="https://www.apple.com" target="_blank" rel="noopener" data-cat="product" data-ep="3" data-tier="A" data-name="apple 滚动叙事与首屏节奏。">
+  <div class="shot"><img src="assets/screenshots/apple.jpg" loading="lazy" alt="Apple 首屏截图"></div>
+  <div class="meta"><span>产品与品牌</span><span>EP3</span><b>A</b></div>
+  <h3>Apple</h3>
+  <p>滚动叙事与首屏节奏。</p>
+  <div class="url">www.apple.com ↗</div>
+</a>
+<a class="card" href="https://www.figma.com" target="_blank" rel="noopener" data-cat="product" data-ep="3" data-tier="A" data-name="figma 产品页信息密度与插画系统。">
+  <div class="shot"><img src="assets/screenshots/figma.jpg" loading="lazy" alt="Figma 首屏截图"></div>
+  <div class="meta"><span>产品与品牌</span><span>EP3</span><b>A</b></div>
+  <h3>Figma</h3>
+  <p>产品页信息密度与插画系统。</p>
+  <div class="url">www.figma.com ↗</div>
+</a>
+<a class="card" href="https://family.co" target="_blank" rel="noopener" data-cat="product" data-ep="3" data-tier="A" data-name="family 字体、圆角、弹性动效，视觉语言完整。">
+  <div class="shot"><img src="assets/screenshots/family.jpg" loading="lazy" alt="Family 首屏截图"></div>
+  <div class="meta"><span>产品与品牌</span><span>EP3</span><b>A</b></div>
+  <h3>Family</h3>
+  <p>字体、圆角、弹性动效，视觉语言完整。</p>
+  <div class="url">family.co ↗</div>
+</a>
+<a class="card" href="https://amie.so" target="_blank" rel="noopener" data-cat="product" data-ep="3" data-tier="A" data-name="amie 色彩体系与交互手感的标杆。">
+  <div class="shot"><img src="assets/screenshots/amie.jpg" loading="lazy" alt="Amie 首屏截图"></div>
+  <div class="meta"><span>产品与品牌</span><span>EP3</span><b>A</b></div>
+  <h3>Amie</h3>
+  <p>色彩体系与交互手感的标杆。</p>
+  <div class="url">amie.so ↗</div>
+</a>
+<a class="card" href="https://www.raycast.com" target="_blank" rel="noopener" data-cat="product" data-ep="3" data-tier="A" data-name="raycast 暗色体系与键盘交互。">
+  <div class="shot"><img src="assets/screenshots/raycast.jpg" loading="lazy" alt="Raycast 首屏截图"></div>
+  <div class="meta"><span>产品与品牌</span><span>EP3</span><b>A</b></div>
+  <h3>Raycast</h3>
+  <p>暗色体系与键盘交互。</p>
+  <div class="url">www.raycast.com ↗</div>
+</a>
+<a class="card" href="https://arc.net" target="_blank" rel="noopener" data-cat="product" data-ep="3" data-tier="B" data-name="arc 品牌与 onboarding 动效。">
+  <div class="shot"><img src="assets/screenshots/arc.jpg" loading="lazy" alt="Arc 首屏截图"></div>
+  <div class="meta"><span>产品与品牌</span><span>EP3</span><b>B</b></div>
+  <h3>Arc</h3>
+  <p>品牌与 onboarding 动效。</p>
+  <div class="url">arc.net ↗</div>
+</a>
+<a class="card" href="https://superlist.com" target="_blank" rel="noopener" data-cat="product" data-ep="3" data-tier="B" data-name="superlist 插画与玩味，不牺牲可用性。">
+  <div class="shot"><img src="assets/screenshots/superlist.jpg" loading="lazy" alt="Superlist 首屏截图"></div>
+  <div class="meta"><span>产品与品牌</span><span>EP3</span><b>B</b></div>
+  <h3>Superlist</h3>
+  <p>插画与玩味，不牺牲可用性。</p>
+  <div class="url">superlist.com ↗</div>
+</a>
+<a class="card" href="https://www.locomotive.ca" target="_blank" rel="noopener" data-cat="studios" data-ep="3" data-tier="S" data-name="locomotive 滚动叙事与版式切换的动效编排。">
+  <div class="shot"><img src="assets/screenshots/locomotive.jpg" loading="lazy" alt="Locomotive 首屏截图"></div>
+  <div class="meta"><span>设计工作室</span><span>EP3</span><b>S</b></div>
+  <h3>Locomotive</h3>
+  <p>滚动叙事与版式切换的动效编排。</p>
+  <div class="url">www.locomotive.ca ↗</div>
+</a>
+<a class="card" href="https://unseen.co" target="_blank" rel="noopener" data-cat="studios" data-ep="3" data-tier="S" data-name="unseen studio 品牌与动效融合，转场干净。">
+  <div class="shot"><img src="assets/screenshots/unseen.jpg" loading="lazy" alt="Unseen Studio 首屏截图"></div>
+  <div class="meta"><span>设计工作室</span><span>EP3</span><b>S</b></div>
+  <h3>Unseen Studio</h3>
+  <p>品牌与动效融合，转场干净。</p>
+  <div class="url">unseen.co ↗</div>
+</a>
+<a class="card" href="https://lusion.co" target="_blank" rel="noopener" data-cat="studios" data-ep="3" data-tier="A" data-name="lusion webgl/3d 叙事，首屏空间感。">
+  <div class="shot"><img src="assets/screenshots/lusion.jpg" loading="lazy" alt="Lusion 首屏截图"></div>
+  <div class="meta"><span>设计工作室</span><span>EP3</span><b>A</b></div>
+  <h3>Lusion</h3>
+  <p>WebGL/3D 叙事，首屏空间感。</p>
+  <div class="url">lusion.co ↗</div>
+</a>
+<a class="card" href="https://activetheory.net" target="_blank" rel="noopener" data-cat="studios" data-ep="3" data-tier="A" data-name="active theory 实验性交互，滚动与鼠标响应。">
+  <div class="shot"><img src="assets/screenshots/active-theory.jpg" loading="lazy" alt="Active Theory 首屏截图"></div>
+  <div class="meta"><span>设计工作室</span><span>EP3</span><b>A</b></div>
+  <h3>Active Theory</h3>
+  <p>实验性交互，滚动与鼠标响应。</p>
+  <div class="url">activetheory.net ↗</div>
+</a>
+<a class="card" href="https://www.resn.co.nz" target="_blank" rel="noopener" data-cat="studios" data-ep="3" data-tier="A" data-name="resn 互动叙事，页面像游戏。">
+  <div class="shot"><img src="assets/screenshots/resn.jpg" loading="lazy" alt="Resn 首屏截图"></div>
+  <div class="meta"><span>设计工作室</span><span>EP3</span><b>A</b></div>
+  <h3>Resn</h3>
+  <p>互动叙事，页面像游戏。</p>
+  <div class="url">www.resn.co.nz ↗</div>
+</a>
+<a class="card" href="https://studiofeixen.ch" target="_blank" rel="noopener" data-cat="studios" data-ep="3" data-tier="A" data-name="studio feixen 把瑞士平面设计直接搬进网页。">
+  <div class="shot"><img src="assets/screenshots/studio-feixen.jpg" loading="lazy" alt="Studio Feixen 首屏截图"></div>
+  <div class="meta"><span>设计工作室</span><span>EP3</span><b>A</b></div>
+  <h3>Studio Feixen</h3>
+  <p>把瑞士平面设计直接搬进网页。</p>
+  <div class="url">studiofeixen.ch ↗</div>
+</a>
+<a class="card" href="https://dia.studio" target="_blank" rel="noopener" data-cat="studios" data-ep="3" data-tier="A" data-name="dia studio 动态识别系统，字体即界面。">
+  <div class="shot"><img src="assets/screenshots/dia.jpg" loading="lazy" alt="DIA Studio 首屏截图"></div>
+  <div class="meta"><span>设计工作室</span><span>EP3</span><b>A</b></div>
+  <h3>DIA Studio</h3>
+  <p>动态识别系统，字体即界面。</p>
+  <div class="url">dia.studio ↗</div>
+</a>
+<a class="card" href="https://order.design" target="_blank" rel="noopener" data-cat="studios" data-ep="3" data-tier="A" data-name="order 纽约工作室，编辑与品牌并重。">
+  <div class="shot"><img src="assets/screenshots/order.jpg" loading="lazy" alt="Order 首屏截图"></div>
+  <div class="meta"><span>设计工作室</span><span>EP3</span><b>A</b></div>
+  <h3>Order</h3>
+  <p>纽约工作室，编辑与品牌并重。</p>
+  <div class="url">order.design ↗</div>
+</a>
+<a class="card" href="https://buck.co" target="_blank" rel="noopener" data-cat="studios" data-ep="3" data-tier="B" data-name="buck 动效与插画系统的整合。">
+  <div class="shot"><img src="assets/screenshots/buck.jpg" loading="lazy" alt="BUCK 首屏截图"></div>
+  <div class="meta"><span>设计工作室</span><span>EP3</span><b>B</b></div>
+  <h3>BUCK</h3>
+  <p>动效与插画系统的整合。</p>
+  <div class="url">buck.co ↗</div>
+</a>
+<a class="card" href="https://rauno.me" target="_blank" rel="noopener" data-cat="motion" data-ep="3" data-tier="S" data-name="rauno freiberg 交互手感细节集，hover、焦点、过渡。">
+  <div class="shot"><img src="assets/screenshots/rauno.jpg" loading="lazy" alt="Rauno Freiberg 首屏截图"></div>
+  <div class="meta"><span>动效与媒体</span><span>EP3</span><b>S</b></div>
+  <h3>Rauno Freiberg</h3>
+  <p>交互手感细节集，hover、焦点、过渡。</p>
+  <div class="url">rauno.me ↗</div>
+</a>
+<a class="card" href="https://emilkowal.ski" target="_blank" rel="noopener" data-cat="motion" data-ep="3" data-tier="A" data-name="emil kowalski 动效原则与缓动曲线。">
+  <div class="shot"><img src="assets/screenshots/emil.jpg" loading="lazy" alt="Emil Kowalski 首屏截图"></div>
+  <div class="meta"><span>动效与媒体</span><span>EP3</span><b>A</b></div>
+  <h3>Emil Kowalski</h3>
+  <p>动效原则与缓动曲线。</p>
+  <div class="url">emilkowal.ski ↗</div>
+</a>
+<a class="card" href="https://www.joshwcomeau.com" target="_blank" rel="noopener" data-cat="motion" data-ep="3" data-tier="A" data-name="josh comeau 用交互演示讲 css 与动效。">
+  <div class="shot"><img src="assets/screenshots/josh-comeau.jpg" loading="lazy" alt="Josh Comeau 首屏截图"></div>
+  <div class="meta"><span>动效与媒体</span><span>EP3</span><b>A</b></div>
+  <h3>Josh Comeau</h3>
+  <p>用交互演示讲 CSS 与动效。</p>
+  <div class="url">www.joshwcomeau.com ↗</div>
+</a>
+<a class="card" href="https://www.itsnicethat.com" target="_blank" rel="noopener" data-cat="media" data-ep="1" data-tier="A" data-name="it's nice that 每日设计新闻，扩视野。">
+  <div class="shot"><img src="assets/screenshots/its-nice-that.jpg" loading="lazy" alt="It's Nice That 首屏截图"></div>
+  <div class="meta"><span>media</span><span>EP1</span><b>A</b></div>
+  <h3>It's Nice That</h3>
+  <p>每日设计新闻，扩视野。</p>
+  <div class="url">www.itsnicethat.com ↗</div>
+</a>
+<a class="card" href="https://bpando.org" target="_blank" rel="noopener" data-cat="media" data-ep="1" data-tier="B" data-name="bp&o 品牌识别评论，看设计决策而非成品。">
+  <div class="shot"><img src="assets/screenshots/bpo.jpg" loading="lazy" alt="BP&O 首屏截图"></div>
+  <div class="meta"><span>media</span><span>EP1</span><b>B</b></div>
+  <h3>BP&O</h3>
+  <p>品牌识别评论，看设计决策而非成品。</p>
+  <div class="url">bpando.org ↗</div>
+</a>
+<a class="card" href="https://the-brandidentity.com" target="_blank" rel="noopener" data-cat="media" data-ep="1" data-tier="B" data-name="the brand identity 品牌项目深度拆解。">
+  <div class="shot"><img src="assets/screenshots/brand-identity.jpg" loading="lazy" alt="The Brand Identity 首屏截图"></div>
+  <div class="meta"><span>media</span><span>EP1</span><b>B</b></div>
+  <h3>The Brand Identity</h3>
+  <p>品牌项目深度拆解。</p>
+  <div class="url">the-brandidentity.com ↗</div>
+</a>
+<a class="card" href="https://designspells.com" target="_blank" rel="noopener" data-cat="media" data-ep="1" data-tier="A" data-name="design spells 微交互细节库：hover、加载、转场。">
+  <div class="shot"><img src="assets/screenshots/design-spells.jpg" loading="lazy" alt="Design Spells 首屏截图"></div>
+  <div class="meta"><span>media</span><span>EP1</span><b>A</b></div>
+  <h3>Design Spells</h3>
+  <p>微交互细节库：hover、加载、转场。</p>
+  <div class="url">designspells.com ↗</div>
+</a>
+<a class="card" href="https://component.gallery" target="_blank" rel="noopener" data-cat="media" data-ep="1" data-tier="B" data-name="component gallery 各家设计系统的组件模式横向对照。">
+  <div class="shot"><img src="assets/screenshots/component-gallery.jpg" loading="lazy" alt="Component Gallery 首屏截图"></div>
+  <div class="meta"><span>media</span><span>EP1</span><b>B</b></div>
+  <h3>Component Gallery</h3>
+  <p>各家设计系统的组件模式横向对照。</p>
+  <div class="url">component.gallery ↗</div>
+</a>
+</main>
+<footer>数据采集于 2026-12-09 · 截图 1600×1000 · 详见 README.md 与 sites/ 目录</footer>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+let filter='all';
+function apply(){
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  cards.forEach(c=>{
+    const okQ=!q||c.dataset.name.includes(q);
+    let okF=true;
+    if(filter.startsWith('ep:'))okF=c.dataset.ep===filter.slice(3);
+    if(filter.startsWith('cat:'))okF=c.dataset.cat===filter.slice(4);
+    c.style.display=(okQ&&okF)?'':'none';
+  });
+}
+document.querySelectorAll('.controls button').forEach(b=>{
+  b.onclick=()=>{
+    document.querySelectorAll('.controls button').forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');filter=b.dataset.filter;apply();
+  };
+});
+document.getElementById('q').addEventListener('input',apply);
+</script>
+</body>
+</html>

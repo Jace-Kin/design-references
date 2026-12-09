@@ -1,0 +1,82 @@
+{
+  "id": "paul-stamatiou",
+  "name": "Paul Stamatiou",
+  "url": "https://paulstamatiou.com",
+  "category": "editorial",
+  "episode": 2,
+  "tier": "B",
+  "finalUrl": "https://paulstamatiou.com/",
+  "metrics": {
+    "title": "Paul Stamatiou",
+    "description": "A blog about technology, design and startups from a designer who codes.",
+    "lang": "en",
+    "colorScheme": "light",
+    "body": {
+      "fontFamily": "PSA, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\"",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(247, 242, 237)",
+      "textTransform": "none"
+    },
+    "h1": {
+      "fontFamily": "PSC, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\"",
+      "fontSize": "28.8px",
+      "fontWeight": "550",
+      "lineHeight": "38.88px",
+      "letterSpacing": "-0.432px",
+      "color": "oklch(0.374 0.01 67.558)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "paragraph": {
+      "fontFamily": "PSC, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\"",
+      "fontSize": "18.4px",
+      "fontWeight": "500",
+      "lineHeight": "27.6px",
+      "letterSpacing": "normal",
+      "color": "rgba(139, 129, 122, 0.9)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "Paul Stamatiou",
+    "h2s": [
+      "Recent gear",
+      "Photos"
+    ],
+    "navItems": [],
+    "fonts": [
+      "SS3V",
+      "PSA",
+      "PS1",
+      "PSC",
+      "PSM"
+    ],
+    "rootVars": {
+      "--scrollbar-lock-width": "0px",
+      "--pf-recede-scale": ".95",
+      "--pf-recede-radius-round": "10px",
+      "--pf-recede-radius": "var(--pf-recede-radius-round)",
+      "--pf-recede-timing": ".39s cubic-bezier(.23, .88, .26, .92)",
+      "--pf-recede-bg": "#d7d7d7",
+      "--pf-recede-card-bg": "var(--color-body)"
+    },
+    "textBlockWidth": 1600,
+    "paragraphWidth": 576,
+    "paragraphParentWidth": 576,
+    "estimatedMeasureCh": 72,
+    "hasCanvas": false,
+    "hasVideo": false,
+    "hasWebGL": true,
+    "sectionCount": 0,
+    "linkCount": 43,
+    "bodyText": "Paul Stamatiou Welcome to my corner of the web. I've been building and running this site for over 20 years, writing about design, code, and just about anything that interests me. I'm the Head of Design at Sesame, where I work on voice-first personal intelligence. Read more. Posts Favorites The Leica reset Changing how I shoot after burning out from photography November 8, 2026 2025 Year in review: Limitless, Sesame, Claude Code, and more January 12, 2026 Browse No More The magic we once had with browsing the web is dwindling. March 13, 2025 The Startup Designer Navigating the chaos, crafting the future August 27, 2024 Stocketa A dive into the app I designed, built and never launched. October 16, 2023 Digital clutter Learning to let go and stop hoarding terabytes April 15, 2023 Hosting your own Mastodon server Join the Fediverse on your own terms March 7, 2023 Mastodon Thoughts on Twitter, Mastodon, and owning your data January 5, 2023 Craft Thoughts on elevating product quality November 14, 2022 Revisiting the iPod Taking a look back and using a 20 year old iPod today. August 6, 2022 10 of 1,225 posts RSS Recent gear RSS Home / Sofirn BLF LT1 Lantern EDC / Mr. Leight Dean S sunglasses Workspace / LG C6 OLED TV Workspace / Anker SOLIX S2000 EDC / Casio F-B100W Camera / Leica M EV1 Photos Photosets Photostream View all Africa COLLECTION France COLLECTION Greece COLLECTION Japan COLLECTION New Zealand COLLECTION Amsterdam Cayman Islands Newport Dumbo The High Line Venice Beach Napa Valley View all photosets Handcrafted by Stammy for 21.25 years · Contact"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:43:29.753Z",
+  "elapsedMs": 9118
+}

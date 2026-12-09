@@ -1,0 +1,569 @@
+{
+  "episode": 2,
+  "title": "编辑、字体与杂志",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "DESIGN REFERENCES / EP2 OF 3",
+      "title": "编辑、字体与杂志",
+      "subtitle": "29 个站：长文怎么排，字体怎么配，专题怎么编",
+      "narration": "第二集，二十九个站，分成三组：编辑型个人站、字体厂牌、独立杂志。它们共同回答一个问题：文字为主的页面，设计感从哪里来。"
+    },
+    {
+      "type": "divider",
+      "num": "01",
+      "title": "编辑：长文怎么读",
+      "subtitle": "measure、字号阶、图片节奏",
+      "count": "14 个站",
+      "narration": "编辑：长文怎么读。measure、字号阶、图片节奏。"
+    },
+    {
+      "type": "site",
+      "index": 1,
+      "total": 29,
+      "id": "craig-mod",
+      "name": "Craig Mod",
+      "cat": "编辑型个人站",
+      "tier": "S",
+      "url": "https://craigmod.com",
+      "blurb": "长文编辑设计标杆，图文节奏与特刊式专题。",
+      "points": [
+        "长文编辑设计标杆，图文节奏与特刊式专题。",
+        "参考等级 S",
+        "类别 编辑型个人站"
+      ],
+      "shot": "assets/screenshots/craig-mod.jpg",
+      "narration": "第 1 个，Craig Mod。把颜色命名成纸墨。paper / ink / rule 三组变量，比一堆散落的 hex 更容易维护，也更容易做暗色。"
+    },
+    {
+      "type": "site",
+      "index": 2,
+      "total": 29,
+      "id": "robin-rendle",
+      "name": "Robin Rendle",
+      "cat": "编辑型个人站",
+      "tier": "A",
+      "url": "https://robinrendle.com",
+      "blurb": "字体排印随笔，标题与正文层级干净。",
+      "points": [
+        "正文 16px/21.6px（1.35）；站名标题 15px/20.25px。",
+        "浅色 #fcfcfd / 暗色 #111113 成对定义，用 light-dark()。",
+        "归档两条线：年份 + 系列，1099 个链接要配搜索。"
+      ],
+      "shot": "assets/screenshots/robin-rendle.jpg",
+      "narration": "第 2 个，Robin Rendle。归档至少两条线。年份回答“什么时候写的”，系列回答“属于哪条线”，两者缺一不可。"
+    },
+    {
+      "type": "site",
+      "index": 3,
+      "total": 29,
+      "id": "maggie-appleton",
+      "name": "Maggie Appleton",
+      "cat": "编辑型个人站",
+      "tier": "A",
+      "url": "https://maggieappleton.com",
+      "blurb": "数字花园式布局，笔记卡片与长文混排。",
+      "points": [
+        "正文 16px/24px；标题 81.8px/89.98px、字重 400。",
+        "奶油纸底 #fcfbf7 / #f6f5f1，正文黑 #353534。",
+        "段落样本栏 371px；文章页可以更宽，但不要超过 720px。"
+      ],
+      "shot": "assets/screenshots/maggie-appleton.jpg",
+      "narration": "第 3 个，Maggie Appleton。按成熟度分类内容。笔记、模式、长文各有完成度，读者知道该用什么心态读。"
+    },
+    {
+      "type": "site",
+      "index": 4,
+      "total": 29,
+      "id": "steph-ango",
+      "name": "Steph Ango",
+      "cat": "编辑型个人站",
+      "tier": "A",
+      "url": "https://stephango.com",
+      "blurb": "极简个人站，字号、行高、留白极精确。",
+      "points": [
+        "正文 19px/28.5px（1.5）；阅读栏 37em，约 703px。",
+        "圆角 4px，标题字重 500，导航只留 About / Now。",
+        "元信息用“日期 · 阅读时长”，不超过一行。"
+      ],
+      "shot": "assets/screenshots/steph-ango.jpg",
+      "narration": "第 4 个，Steph Ango。用 em 定义阅读栏。37em 就是一行 37 字，换字号时版面不会崩。"
+    },
+    {
+      "type": "site",
+      "index": 5,
+      "total": 29,
+      "id": "manuel-moreale",
+      "name": "Manuel Moreale",
+      "cat": "编辑型个人站",
+      "tier": "B",
+      "url": "https://manuelmoreale.com",
+      "blurb": "小体量日常写作的排版样本。",
+      "points": [
+        "正文 19.62px/34.27px（1.75）；标题 31.39px/47.09px、字重 700。",
+        "正文栏约 685px（70ch）；衬线字体 Iowan。",
+        "暗色默认，链接靠下划线区分，不设强调色。"
+      ],
+      "shot": "assets/screenshots/manuel-moreale.jpg",
+      "narration": "第 5 个，Manuel Moreale。衬线正文可以成立，但要有大字号和宽行距。19.6px/1.75 是它的底线，中文不要低于 18px/1.7。"
+    },
+    {
+      "type": "site",
+      "index": 6,
+      "total": 29,
+      "id": "gwern",
+      "name": "Gwern",
+      "cat": "编辑型个人站",
+      "tier": "A",
+      "url": "https://gwern.net",
+      "blurb": "超长文的导航、sidenote 与目录体系。",
+      "points": [
+        "正文 20px/32px（1.6）；标题 50px/57.5px、字重 600、字距 -1px。",
+        "主栏约 895px（90ch），用右栏 sidenote 撑住。",
+        "黑白灰：纸 #fff、墨 #000、链接 #333、hover #888。"
+      ],
+      "shot": "assets/screenshots/gwern.jpg",
+      "narration": "第 6 个，Gwern。用 sidenote 替代脚注。注释放在右栏、与正文同高，长文阅读不用来回翻页。"
+    },
+    {
+      "type": "site",
+      "index": 7,
+      "total": 29,
+      "id": "ciechanowski",
+      "name": "Bartosz Ciechanowski",
+      "cat": "编辑型个人站",
+      "tier": "S",
+      "url": "https://ciechanow.ski",
+      "blurb": "交互式讲解长文，文章即体验。",
+      "points": [
+        "正文 19.2px/30.72px（1.6）；标题 38.4px、字重 600。",
+        "正文栏约 704px（88ch），画布可以全宽。",
+        "每 2–3 段插一个可操作模型，不要堆在文末。"
+      ],
+      "shot": "assets/screenshots/ciechanowski.jpg",
+      "narration": "第 7 个，Bartosz Ciechanowski。一篇文章配一个可操作模型。不是动图，而是能拖、能转、能调参数的图。"
+    },
+    {
+      "type": "site",
+      "index": 8,
+      "total": 29,
+      "id": "increment",
+      "name": "Increment",
+      "cat": "编辑型个人站",
+      "tier": "A",
+      "url": "https://increment.com",
+      "blurb": "杂志式专题，已停刊但版式仍可学。",
+      "points": [
+        "正文 18px/31.5px（1.75）；标题 32px/32px、字重 700。",
+        "正文栏约 689px（86ch）；每期一个主题色 + 封面插画。",
+        "期号、目录、作者三件套缺一不可。"
+      ],
+      "shot": "assets/screenshots/increment.jpg",
+      "narration": "第 8 个，Increment。按期组织内容。5–8 篇一个主题，配封面和目录，比散落的标签更有编辑感。"
+    },
+    {
+      "type": "site",
+      "index": 9,
+      "total": 29,
+      "id": "pudding",
+      "name": "The Pudding",
+      "cat": "编辑型个人站",
+      "tier": "A",
+      "url": "https://pudding.cool",
+      "blurb": "数据叙事与滚动编排。",
+      "points": [
+        "正文 16px/22.4px（1.4）；正文栏约 365px（46ch）。",
+        "图表可以全宽出血，文字保持窄栏。",
+        "期号 + 日期放在标题上方，形成档案感。"
+      ],
+      "shot": "assets/screenshots/pudding.jpg",
+      "narration": "第 9 个，The Pudding。窄文本 + 全宽图表。文字 36–40 字，图表可以出血，读者在“读”和“看”之间切换。"
+    },
+    {
+      "type": "site",
+      "index": 10,
+      "total": 29,
+      "id": "frank-chimero",
+      "name": "Frank Chimero",
+      "cat": "编辑型个人站",
+      "tier": "A",
+      "url": "https://frankchimero.com",
+      "blurb": "编辑式个人站，文章页就是设计作品。",
+      "points": [
+        "正文 14px/21px；标题 13px/19.5px，标题比正文还小。",
+        "暗色 #3d4340 / #eeeeee，强调 #5e786d，圆角 0。",
+        "全页只有 3 个链接，关于页一屏说完。"
+      ],
+      "shot": "assets/screenshots/frank-chimero.jpg",
+      "narration": "第 10 个，Frank Chimero。“关于”页做成一屏名片。一句话身份 + 三个入口，不要放长履历。"
+    },
+    {
+      "type": "site",
+      "index": 11,
+      "total": 29,
+      "id": "khoi-vinh",
+      "name": "Khoi Vinh",
+      "cat": "编辑型个人站",
+      "tier": "B",
+      "url": "https://www.subtraction.com",
+      "blurb": "设计评论与个人写作，克制耐读。",
+      "points": [
+        "抓取无实测数据；从公开页面看是“小字号 + 单栏 + 侧栏”的传统博客结构。",
+        "短评与长文共用模板，只改字号与间距。",
+        "侧栏放归档、链接、简介；移动端折叠到文末。"
+      ],
+      "shot": "assets/screenshots/khoi-vinh.jpg",
+      "narration": "第 11 个，Khoi Vinh。短评和长文共用模板。只改字号和间距，不要另做一套卡片，视觉噪音会少很多。"
+    },
+    {
+      "type": "site",
+      "index": 12,
+      "total": 29,
+      "id": "paco-coursey",
+      "name": "Paco Coursey",
+      "cat": "编辑型个人站",
+      "tier": "B",
+      "url": "https://paco.me",
+      "blurb": "极简个人站，留白与字号控制。",
+      "points": [
+        "正文 16px/28px（1.75）；标题 16px/28px、字重 500。",
+        "页面宽 1072px，阅读宽 640px，两级宽度分开。",
+        "字体三档：Sohne（UI）、Newsreader（编辑）、Inter（回退）。"
+      ],
+      "shot": "assets/screenshots/paco-coursey.jpg",
+      "narration": "第 12 个，Paco Coursey。页面宽度和阅读宽度分开。--page-width 1072 / --content-width 640，两级宽度各管一件事。"
+    },
+    {
+      "type": "site",
+      "index": 13,
+      "total": 29,
+      "id": "shu-ding",
+      "name": "Shu Ding",
+      "cat": "编辑型个人站",
+      "tier": "B",
+      "url": "https://shud.in",
+      "blurb": "字体驱动、几乎无装饰的个人站。",
+      "points": [
+        "正文 16px/28px（1.75）；标题 16px/28px、字重 600、字距 0.136px。",
+        "正文栏 616px（约 38 个汉字）；背景 #fcfcfc。",
+        "中/英/日三套字族；开 cpsp、数字等宽、标点挤压。"
+      ],
+      "shot": "assets/screenshots/shu-ding.jpg",
+      "narration": "第 13 个，Shu Ding。中文、拉丁、等宽各配一套字族。混排时不要互相将就，标点挤压和数字等宽顺手打开。"
+    },
+    {
+      "type": "site",
+      "index": 14,
+      "total": 29,
+      "id": "paul-stamatiou",
+      "name": "Paul Stamatiou",
+      "cat": "编辑型个人站",
+      "tier": "B",
+      "url": "https://paulstamatiou.com",
+      "blurb": "摄影与长文混排，图片叙事。",
+      "points": [
+        "正文 18.4px/27.6px（1.5）；标题 28.8px/38.88px、字重 550。",
+        "正文栏 576px（72ch）；图片可以全宽。",
+        "图片浮层 0.39s cubic-bezier(.23,.88,.26,.92)，圆角 10px。"
+      ],
+      "shot": "assets/screenshots/paul-stamatiou.jpg",
+      "narration": "第 14 个，Paul Stamatiou。图片浮层用 0.39s cubic-bezier(.23,.88,.26,.92)。这个曲线“快出慢入”，比 ease-in-out 更有物理感。"
+    },
+    {
+      "type": "divider",
+      "num": "02",
+      "title": "字体：字号阶与搭配",
+      "subtitle": "从样张里量比例，而不是看气质",
+      "count": "9 个站",
+      "narration": "字体：字号阶与搭配。从样张里量比例，而不是看气质。"
+    },
+    {
+      "type": "site",
+      "index": 15,
+      "total": 29,
+      "id": "typewolf",
+      "name": "Typewolf",
+      "cat": "字体与排印",
+      "tier": "A",
+      "url": "https://www.typewolf.com",
+      "blurb": "字体搭配与字号层级参考。",
+      "points": [
+        "抓取无实测数据；它以“真实站点拆解 + 字体清单 + 替代方案”为核心。",
+        "每个推荐绑定一个实际页面，不写抽象搭配。",
+        "结尾给“买不起时用什么替代”，提高可执行性。"
+      ],
+      "shot": "assets/screenshots/typewolf.jpg",
+      "narration": "第 15 个，Typewolf。推荐字体时配“使用现场”和“替代方案”。只说“好看”没有信息量，只说“用什么”没有可执行性。"
+    },
+    {
+      "type": "site",
+      "index": 16,
+      "total": 29,
+      "id": "practical-typography",
+      "name": "Practical Typography",
+      "cat": "字体与排印",
+      "tier": "A",
+      "url": "https://practicaltypography.com",
+      "blurb": "行宽、行高、字号比例的规则速查。",
+      "points": [
+        "正文 21.84px/31.67px（1.45）；标题 24.02px/34.83px、字重 700。",
+        "行宽 2–3 个字母表；行高 1.4–1.6；段距小于行高。",
+        "提供字体切换器，同一段文字可换字体预览。"
+      ],
+      "shot": "assets/screenshots/practical-typography.jpg",
+      "narration": "第 16 个，Practical Typography。把排版写成 8–10 条硬规则。字号、行高、栏宽、段距各一条，放进项目文档，改版时逐条对。"
+    },
+    {
+      "type": "site",
+      "index": 17,
+      "total": 29,
+      "id": "grilli-type",
+      "name": "Grilli Type",
+      "cat": "字体与排印",
+      "tier": "S",
+      "url": "https://www.grillitype.com",
+      "blurb": "字体样张页就是版式课，超大字号与网格。",
+      "points": [
+        "展示段落 48px/45.12px（0.94）；正文 16px/24px。",
+        "每套字体绑定一色：红 #eb4a26、绿 #007403、黄 #ffd500、紫 #6428ff。",
+        "展示字紧排，阅读字保持 1.5 行高。"
+      ],
+      "shot": "assets/screenshots/grilli-type.jpg",
+      "narration": "第 17 个，Grilli Type。给栏目一个颜色。不是随机配色，而是把颜色当成索引，标签、细线、封面共用一色。"
+    },
+    {
+      "type": "site",
+      "index": 18,
+      "total": 29,
+      "id": "klim",
+      "name": "Klim Type Foundry",
+      "cat": "字体与排印",
+      "tier": "S",
+      "url": "https://klim.co.nz",
+      "blurb": "极克制的编辑风，Fonts in use 是真实项目库。",
+      "points": [
+        "正文 16px/24px；样本段落 16px/19px（1.19）。",
+        "正文栏约 508px（64ch）；暗色 + 灰阶。",
+        "导航只留 Fonts 一个主入口，其他收进页脚。"
+      ],
+      "shot": "assets/screenshots/klim.jpg",
+      "narration": "第 18 个，Klim Type Foundry。把“in use”当主内容。字体/工具/组件页最缺的不是参数，而是“它在真实项目里长什么样”。"
+    },
+    {
+      "type": "site",
+      "index": 19,
+      "total": 29,
+      "id": "dinamo",
+      "name": "Dinamo",
+      "cat": "字体与排印",
+      "tier": "A",
+      "url": "https://abcdinamo.com",
+      "blurb": "瑞士式系统化设计，变量字体动态演示。",
+      "points": [
+        "标题 75.1px/67.59px（0.9）；段落 15.3px/19.89px（1.3）。",
+        "基础字号 9.77px 只是页面基准，不要当正文。",
+        "可变字体滑块 + 高饱和色块，每区块一色。"
+      ],
+      "shot": "assets/screenshots/dinamo.jpg",
+      "narration": "第 19 个，Dinamo。可变字体可以做交互。一个滑块让读者看到字重/宽度变化，比十张静态样张更直观。"
+    },
+    {
+      "type": "site",
+      "index": 20,
+      "total": 29,
+      "id": "pangram-pangram",
+      "name": "Pangram Pangram",
+      "cat": "字体与排印",
+      "tier": "A",
+      "url": "https://www.pangrampangram.com",
+      "blurb": "实验、年轻，样张视觉冲击力强。",
+      "points": [
+        "正文 14px/18.2px；标题同尺寸、字重 600；段落 15.75px/20.47px。",
+        "正文栏约 632px（90ch）；样张可以更宽。",
+        "“Try for Free”放在首屏，Font in Use 做信任。"
+      ],
+      "shot": "assets/screenshots/pangram-pangram.jpg",
+      "narration": "第 20 个，Pangram Pangram。把“试用”放在首屏。资源/工具页的第一动作应该是“试”，不是“读品牌故事”。"
+    },
+    {
+      "type": "site",
+      "index": 21,
+      "total": 29,
+      "id": "commercial-type",
+      "name": "Commercial Type",
+      "cat": "字体与排印",
+      "tier": "B",
+      "url": "https://commercialtype.com",
+      "blurb": "老牌厂牌的严谨样张，适合看字号阶。",
+      "points": [
+        "正文 18.4px/25.76px（1.4）；标题同尺寸、行高 21.16px。",
+        "正文栏撑满展示区；家族/字重数写在标题旁。",
+        "深色底、无强调色，靠字体样张提供视觉。"
+      ],
+      "shot": "assets/screenshots/commercial-type.jpg",
+      "narration": "第 21 个，Commercial Type。规格前置。标题旁写清家族数、字重数、字符集，读者一眼知道体量。"
+    },
+    {
+      "type": "site",
+      "index": 22,
+      "total": 29,
+      "id": "the-type",
+      "name": "The Type",
+      "cat": "字体与排印",
+      "tier": "A",
+      "url": "https://www.thetype.com",
+      "blurb": "中文语境下的字体排印评论，版式与内容俱佳。",
+      "points": [
+        "正文 16.2px/21.87px（1.35）；段落 14.4px/20.16px（1.4）。",
+        "背景米色 #edeae4，白 #fff，黑 #000。",
+        "中/英切换；商品与研究同级卡片。"
+      ],
+      "shot": "assets/screenshots/the-type.jpg",
+      "narration": "第 22 个，The Type。中文内容优先讨论汉字排印。不要直接把“2–3 个字母表”的英文规则翻译成中文。"
+    },
+    {
+      "type": "site",
+      "index": 23,
+      "total": 29,
+      "id": "fonts-in-use",
+      "name": "Fonts In Use",
+      "cat": "字体与排印",
+      "tier": "A",
+      "url": "https://fontsinuse.com",
+      "blurb": "真实场景里的字体搭配，可按行业与媒介筛。",
+      "points": [
+        "正文 14px/22.4px（1.6）；小字 10px/12px。",
+        "三轴索引：字体 / 格式 / 主题；主题旁写计数。",
+        "每个条目配现场图 + 来源 + 设计者。"
+      ],
+      "shot": "assets/screenshots/fonts-in-use.jpg",
+      "narration": "第 23 个，Fonts In Use。三轴索引。字体、场景、年份分开筛，比一个标签云更能回答“我要找什么”。"
+    },
+    {
+      "type": "divider",
+      "num": "03",
+      "title": "杂志：专题怎么编",
+      "subtitle": "期制、封面、文章模板",
+      "count": "6 个站",
+      "narration": "杂志：专题怎么编。期制、封面、文章模板。"
+    },
+    {
+      "type": "site",
+      "index": 24,
+      "total": 29,
+      "id": "works-in-progress",
+      "name": "Works in Progress",
+      "cat": "独立杂志与出版",
+      "tier": "S",
+      "url": "https://worksinprogress.co",
+      "blurb": "长文杂志编排，专题、书评、目录的节奏。",
+      "points": [
+        "标题 48px/62.4px（1.3）；段落 14px/21px（1.5）。",
+        "栏目色：Science #363b8f、Economics #e20a39、Culture #cee0dc、Politics #f4d06f。",
+        "期制 + 订阅 + 印刷版，三件套一起做。"
+      ],
+      "shot": "assets/screenshots/works-in-progress.jpg",
+      "narration": "第 24 个，Works in Progress。栏目一色 + 期制。颜色做索引，期做节奏，两者叠加才有“刊物感”。"
+    },
+    {
+      "type": "site",
+      "index": 25,
+      "total": 29,
+      "id": "stripe-press",
+      "name": "Stripe Press",
+      "cat": "独立杂志与出版",
+      "tier": "S",
+      "url": "https://press.stripe.com",
+      "blurb": "书籍详情页即产品页范本，一套设计语言贯穿。",
+      "points": [
+        "段落 14px/21px；正文栏 562px（70ch）。",
+        "三字体：Cardinal Fruit（展示）、Suisse（正文）、Suisse Mono（元信息）。",
+        "书页结构：封面、摘要、作者、目录、购买。"
+      ],
+      "shot": "assets/screenshots/stripe-press.jpg",
+      "narration": "第 25 个，Stripe Press。把长文当一本书排。封面、摘要、目录、正文、相关阅读，五段结构。"
+    },
+    {
+      "type": "site",
+      "index": 26,
+      "total": 29,
+      "id": "noema",
+      "name": "Noema",
+      "cat": "独立杂志与出版",
+      "tier": "A",
+      "url": "https://www.noemamag.com",
+      "blurb": "专题 art direction，图像与标题的咬合。",
+      "points": [
+        "正文 21px，适合深度阅读；中文对应 19–20px/1.7。",
+        "每篇一张主视觉，标题与图像一起设计。",
+        "栏目多，但首屏只给 Top 10 + 精选 + 入口。"
+      ],
+      "shot": "assets/screenshots/noema.jpg",
+      "narration": "第 26 个，Noema。每篇长文一张主视觉。不是装饰图，而是标题的视觉版本。"
+    },
+    {
+      "type": "site",
+      "index": 27,
+      "total": 29,
+      "id": "public-domain-review",
+      "name": "Public Domain Review",
+      "cat": "独立杂志与出版",
+      "tier": "A",
+      "url": "https://publicdomainreview.org",
+      "blurb": "档案图像与排版结合，essay 页尤其好。",
+      "points": [
+        "正文 15.5px/21.7px（1.4）；标题 32px/36.8px、字重 700。",
+        "衬线正文 + 无衬线标题；深色默认。",
+        "图注写全：来源、年代、说明；Collection 做中间层。"
+      ],
+      "shot": "assets/screenshots/public-domain-review.jpg",
+      "narration": "第 27 个，Public Domain Review。图注当内容。来源、年代、说明写完整，图片才有信息价值。"
+    },
+    {
+      "type": "site",
+      "index": 28,
+      "total": 29,
+      "id": "quanta",
+      "name": "Quanta",
+      "cat": "独立杂志与出版",
+      "tier": "A",
+      "url": "https://www.quantamagazine.org",
+      "blurb": "科学插画、信息图与正文的配比。",
+      "points": [
+        "正文 16px/27.2px（1.7）；标题 40px/46px、字重 700。",
+        "段落 16px/30px；正文栏窄于插画，图文交替。",
+        "每篇至少一张解释性插画或动画。"
+      ],
+      "shot": "assets/screenshots/quanta.jpg",
+      "narration": "第 28 个，Quanta。配一张“解释图”，不是截图。把结构画出来，比多写 500 字有效。"
+    },
+    {
+      "type": "site",
+      "index": 29,
+      "total": 29,
+      "id": "creative-independent",
+      "name": "The Creative Independent",
+      "cat": "独立杂志与出版",
+      "tier": "B",
+      "url": "https://thecreativeindependent.com",
+      "blurb": "访谈类长文版式，标题与引文处理。",
+      "points": [
+        "正文 16px/18.4px（1.15）；行高偏紧，适合短段落。",
+        "类型色：Approaches #c66026、Focuses #48699B、Guides #f8f8ea、Questions #09099b。",
+        "访谈用 Q/A 结构，问题加粗、回答正常。"
+      ],
+      "shot": "assets/screenshots/creative-independent.jpg",
+      "narration": "第 29 个，The Creative Independent。访谈用 Q/A 结构。问题加粗、回答正常，读者能扫，也能读。"
+    },
+    {
+      "type": "outro",
+      "title": "排版就是设计",
+      "lines": [
+        "EP2 覆盖 29 个站",
+        "完整分析见 02、03、04 三个文件",
+        "下一集：产品、动效与工作室"
+      ],
+      "narration": "这一集的二十九个站，完整分析在 02、03、04 三个文件里。下一集，我们看产品站、工作室和动效细节。"
+    }
+  ]
+}

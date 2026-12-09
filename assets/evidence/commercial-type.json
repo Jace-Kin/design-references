@@ -1,0 +1,91 @@
+{
+  "id": "commercial-type",
+  "name": "Commercial Type",
+  "url": "https://commercialtype.com",
+  "category": "typography",
+  "episode": 2,
+  "tier": "B",
+  "finalUrl": "https://commercialtype.com/",
+  "metrics": {
+    "title": "Commercial Type",
+    "description": "",
+    "lang": "en",
+    "colorScheme": "dark",
+    "body": {
+      "fontFamily": "\"Styrene UI A\", Arial, sans-serif",
+      "fontSize": "18.4px",
+      "fontWeight": "400",
+      "lineHeight": "25.76px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1": {
+      "fontFamily": "\"Styrene UI A\", Arial, sans-serif",
+      "fontSize": "18.4px",
+      "fontWeight": "400",
+      "lineHeight": "21.16px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "uppercase"
+    },
+    "paragraph": {
+      "fontFamily": "Frame, \"Times New Roman\", serif",
+      "fontSize": "18.4px",
+      "fontWeight": "400",
+      "lineHeight": "27.6px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "CUSTOM",
+    "h2s": [
+      "Select Licenses",
+      "Cart",
+      "Select Fonts",
+      "Selected Good",
+      "Login",
+      "Register",
+      "End User License Agreement",
+      "Licensee",
+      "Shipping",
+      "Billing"
+    ],
+    "navItems": [
+      "Commercial Type",
+      "Catalog",
+      "Custom",
+      "Design",
+      "News",
+      "Goods",
+      "About",
+      "EULA",
+      "Login"
+    ],
+    "fonts": [
+      "Styrene UI A",
+      "Styrene UI B",
+      "Frame",
+      "Styrene UI B Footnotes"
+    ],
+    "rootVars": {},
+    "textBlockWidth": 1600,
+    "paragraphWidth": 0,
+    "paragraphParentWidth": 0,
+    "estimatedMeasureCh": 174,
+    "hasCanvas": false,
+    "hasVideo": false,
+    "hasWebGL": true,
+    "sectionCount": 8,
+    "linkCount": 36,
+    "bodyText": "Commercial Type Skip to main Catalog Custom Design News Goods About EULA Login VIEW CART 2 Families, 24 Styles Schenk 5 Styles Spectator 4 Families, 48 Styles New Doric 6 Families, 84 Styles Action Grotesque 16 Styles Commercial Type creates new typefaces with firm roots in history. We specialize equally in commissioned work for clients and an extensive library for general use. All of our licensing is a one-time fee for perpetual usage. CUSTOM Commercial Type has created custom typefaces for clients worldwide, with a concentration on editorial, cultural, and retail projects. New type for Rolling Stone OMNY Titling for the New York transit system Logotype evolution for l’eggs Chobani Serif for Chobani Spiller for the V&A View Previous View Next DESIGN STUDIO Building on our foundations in type design, the Commercial Type Design Studio develops visual identity systems, generating a distinctive voice for each client. Refining American luxury A fingerprint on sustainability management A greenspace for literary voices View Previous View Next GOODS With a keen interest in how our work exists in the real world, we offer printed specimens and other products that help bring our typefaces to life. Vault Zine Peter Saville t-shirt (neon) Dahsar & Commercial Classics Successor poster View Previous View Next Email SUBSCRIBE Classics Showcase Food Issue Accessibility FAQs © 2026 Commercial Type. All rights reserved. Designed and developed by GrayBits Creative direction by Vance Wellenstein"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:43:56.002Z",
+  "elapsedMs": 17153
+}

@@ -1,0 +1,103 @@
+{
+  "id": "component-gallery",
+  "name": "Component Gallery",
+  "url": "https://component.gallery",
+  "category": "media",
+  "episode": 1,
+  "tier": "B",
+  "finalUrl": "https://component.gallery/",
+  "metrics": {
+    "title": "The Component Gallery",
+    "description": "An up-to-date repository of interface components based on examples from the world of design systems, designed to be a reference for anyone building user interfaces.",
+    "lang": "en",
+    "colorScheme": "dark",
+    "body": {
+      "fontFamily": "\"Instrument Sans\", ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "rgb(74, 72, 70)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1": {
+      "fontFamily": "\"Instrument Sans\", ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "rgb(74, 72, 70)",
+      "backgroundColor": "rgb(247, 245, 242)",
+      "textTransform": "none"
+    },
+    "paragraph": {
+      "fontFamily": "\"Instrument Sans\", ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "fontSize": "16.3264px",
+      "fontWeight": "400",
+      "lineHeight": "24.4896px",
+      "letterSpacing": "normal",
+      "color": "rgb(74, 72, 70)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "The Component Gallery",
+    "h2s": [
+      "COMPONENTS",
+      "Carousel",
+      "Tree view",
+      "Popover",
+      "Rating",
+      "Accordion",
+      "Quote",
+      "Pagination",
+      "Tabs",
+      "DESIGN SYSTEMS"
+    ],
+    "navItems": [
+      "The Component Gallery",
+      "COMPONENTS",
+      "DESIGN SYSTEMS",
+      "ABOUT"
+    ],
+    "fonts": [
+      "Instrument Serif",
+      "Instrument Sans",
+      "JetBrains Mono",
+      "Adjusted Georgia Fallback"
+    ],
+    "rootVars": {
+      "--grid-display-size": "calc((100vw - 3rem - 1px) / 24)",
+      "--fade-size": "24px",
+      "--color-bg-primary": "#343232",
+      "--color-bg-highlight": "#1f1d1d",
+      "--color-bg-secondary": "#4a4846",
+      "--color-bg-highlight-invert": "#fff",
+      "--color-text-primary": "#ccc9c5",
+      "--color-text-secondary": "#a09d9a",
+      "--color-text-highlight": "#e2dfdb",
+      "--color-text-highlight-invert": "#1f1d1d",
+      "--color-text-decoration": "#8b8885",
+      "--color-border-primary": "#8b8885",
+      "--color-border-highlight": "#f7f5f2",
+      "--color-gradient-highlight-1": "#a09d9a",
+      "--color-gradient-highlight-2": "#ccc9c5",
+      "--color-gradient-background": "#292827"
+    },
+    "textBlockWidth": 1454,
+    "paragraphWidth": 695,
+    "paragraphParentWidth": 695,
+    "estimatedMeasureCh": 87,
+    "hasCanvas": false,
+    "hasVideo": false,
+    "hasWebGL": true,
+    "sectionCount": 0,
+    "linkCount": 46,
+    "bodyText": "The Component Gallery SEARCH ^ K COMPONENTS DESIGN SYSTEMS ABOUT 60 components, 95 design systems, 2,671 examples. The Component Gallery is an up-to-date repository of interface components based on examples from the world of design systems, designed to be a reference for anyone building user interfaces. COMPONENTS View all Carousel Content slider A means of displaying multiple slides of content, one or more at a time. Navigation between slides can be controlled via swiping, scrolling, or buttons. Tree view A component for displaying nested hierarchical information, such as a table of contents or directory structure. Popover An element that pops up from another element over other content; it differs from a tooltip in that it is usually triggered via click instead of hover and can contain interactive elements. Rating Ratings let users see and/or set a star rating for a product or other item. Accordion Arrow toggle, Collapse, Collapsible sections, Collapsible, Details, Disclosure, Expandable, Expander, ShowyHideyThing An accordion is a vertical stack of interactive headings used to toggle the display of further information; each item can be 'collapsed' with just a short label visible or 'expanded' to show the full content. Quote Pull quote, Block quote Quotes are used to display a quotation: either from a person or another outside source or to highlight a passage of the current document (a pull quote). Pagination Pagination is the process of splitting information over multiple pages instead of showing it all on a single page; also the name for the interface component used for navigating between these pages. Tabs Tabbed interface Tabbed interfaces are a way of navigating between multiple panels, reducing clutter and fitting more into a smaller space. DESIGN SYSTEMS View all"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:45:30.581Z",
+  "elapsedMs": 9180
+}

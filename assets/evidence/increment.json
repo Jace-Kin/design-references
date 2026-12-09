@@ -1,0 +1,87 @@
+{
+  "id": "increment",
+  "name": "Increment",
+  "url": "https://increment.com",
+  "category": "editorial",
+  "episode": 2,
+  "tier": "A",
+  "finalUrl": "https://increment.com/",
+  "metrics": {
+    "title": "Increment: Planning",
+    "description": "This issue examines the ever-evolving practices of software planning—and how we can craft plans that enrich communication, alignment, and impact on engineering teams.",
+    "lang": "",
+    "colorScheme": "light",
+    "body": {
+      "fontFamily": "baton-turbo, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "color": "rgb(76, 112, 177)",
+      "backgroundColor": "rgb(242, 242, 242)",
+      "textTransform": "none"
+    },
+    "h1": {
+      "fontFamily": "baton-turbo, sans-serif",
+      "fontSize": "32px",
+      "fontWeight": "700",
+      "lineHeight": "32px",
+      "letterSpacing": "normal",
+      "color": "rgb(76, 112, 177)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "paragraph": {
+      "fontFamily": "baton-turbo, sans-serif",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "31.5px",
+      "letterSpacing": "normal",
+      "color": "rgb(89, 89, 89)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "",
+    "h2s": [
+      "Buy the print edition",
+      "CONTINUE READING"
+    ],
+    "navItems": [
+      "NEW\nBuy the print edition",
+      "Issues",
+      "Topics",
+      "Store",
+      "About",
+      "1\nOn-Call",
+      "2\nCloud",
+      "3\nDevelopment",
+      "4\nEnergy & Environment",
+      "5\nProgramming Languages",
+      "6\nDocumentation",
+      "7\nSecurity"
+    ],
+    "fonts": [
+      "bt-arrows",
+      "tiempos-text",
+      "tiempos-head",
+      "baton-turbo",
+      "input-mono-cond"
+    ],
+    "rootVars": {},
+    "textBlockWidth": 1600,
+    "paragraphWidth": 689,
+    "paragraphParentWidth": 689,
+    "estimatedMeasureCh": 86,
+    "hasCanvas": true,
+    "hasVideo": false,
+    "hasWebGL": true,
+    "sectionCount": 3,
+    "linkCount": 90,
+    "bodyText": "NEW Buy the print edition Issues Topics Store About 1 On-Call 2 Cloud 3 Development 4 Energy & Environment 5 Programming Languages 6 Documentation 7 Security 8 Internationalization 9 Open Source 10 Testing 11 Teams 12 Software Architecture 13 Frontend 14 APIs 15 Remote 16 Reliability 17 Containers 18 Mobile ISSUE 19 NOVEMBER 2021 Planning This issue examines the ever-evolving practices of software planning—and how we can craft plans that enrich communication, alignment, and impact on engineering teams. MORE ABOUT THIS ISSUE LEEMAY NASSERY Reframing tech debt If we bake addressing tech debt into our plans, could it become an opportunity to build abundance into our systems? JAMES STANIER Planning for momentum On reimagining planning as a dynamic and generative process. UPEKA BEE Planning in the dark When planning product development before you have product-market fit, continual iteration and getting comfortable with discomfort can help light the way. DAVID NOËL-ROMAS An IC’s guide to roadmap planning How individual contributors can leverage their unique perspective to advance alignment and clarity of vision. JAMES TURNBULL A primer on product management for engineers Breaking down the basics and benefits for engineers looking to manage product development with precision and verve. MELISSA HUANG The great tightrope act By thoughtfully balancing ideas and inputs during the planning process, engineering managers can enrich team impacts and business outcomes. VAIDEHI JOSHI Planning for change with RFCs How an enduring framework for knowledge-sharing and decision-making helped one team make more informed, egalitarian decisions—and how you can too. PETE HODGSON Road to somewhere By sharing both the route and the destination to our strategic objectives, we can set ourselves up f"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:43:17.487Z",
+  "elapsedMs": 11914
+}

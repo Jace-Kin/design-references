@@ -1,0 +1,84 @@
+{
+  "id": "stripe",
+  "name": "Stripe",
+  "url": "https://stripe.com",
+  "category": "product",
+  "episode": 3,
+  "tier": "S",
+  "finalUrl": "https://stripe.com/",
+  "metrics": {
+    "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
+    "description": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models, and manage money movement.",
+    "lang": "en-US",
+    "colorScheme": "dark",
+    "body": {
+      "fontFamily": "sohne-var, \"SF Pro Display\", sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1": {
+      "fontFamily": "sohne-var, \"SF Pro Display\", sans-serif",
+      "fontSize": "48px",
+      "fontWeight": "300",
+      "lineHeight": "55.2px",
+      "letterSpacing": "-0.96px",
+      "color": "rgb(129, 184, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "paragraph": {
+      "fontFamily": "sohne-var, \"SF Pro Display\", sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "300",
+      "lineHeight": "19.6px",
+      "letterSpacing": "normal",
+      "color": "rgb(100, 116, 141)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "Financial infrastructure to grow your revenue. Accept payments, handle business banking,1 and implement custom revenue models—from your first transaction to your billionth.",
+    "h2s": [
+      "Flexible solutions for every business model.",
+      "The backbone of global commerce",
+      "Powering businesses of all sizes.",
+      "Reliable, extensible infrastructure for every stack.",
+      "What’s happening"
+    ],
+    "navItems": [
+      "Pricing",
+      "Sign in",
+      "Start now",
+      "Contact sales",
+      "Sign in\nSign in",
+      "Contact sales",
+      "Stripe for enterprises",
+      "Stripe for startups",
+      "Stripe for platforms"
+    ],
+    "fonts": [
+      "sohne-var",
+      "SourceCodePro"
+    ],
+    "rootVars": {},
+    "textBlockWidth": 1600,
+    "paragraphWidth": 920,
+    "paragraphParentWidth": 1232,
+    "estimatedMeasureCh": 115,
+    "hasCanvas": true,
+    "hasVideo": false,
+    "hasWebGL": true,
+    "sectionCount": 16,
+    "linkCount": 189,
+    "bodyText": "Products Solutions Developers Resources Pricing Sign in Sign in Contact sales Global GDP running on Stripe: 1.76324850% 1.76324850% Financial infrastructure to grow your revenue. Accept payments, handle business banking,1 and implement custom revenue models—from your first transaction to your billionth. Financial infrastructure to grow your revenue. Accept payments, handle business banking,1 and implement custom revenue models—from your first transaction to your billionth. Get started Sign up with Google Flexible solutions for every business model. Grow your business with a comprehensive set of payments and financial tools⁠—⁠designed to work individually or together. Accept and optimize payments globally—online, in person, and through agents Pay Roastery Cartsy bezahlen Showflix に支払う Pay Roastery $5.46 €26.89 ¥5,000 $5.46 Tap, insert, or swipe to pay Zum Bezahlen Karte auflegen, einführen oder durchziehen タップ、挿入、またはスワイプして支払う Tap, insert, or swipe to pay Mocha Latte $5.50 Loyalty (10% off) -$0.55 Tax $0.51 Total $5.46 Deluxe-Hemd €22.60 VAT €4.29 Summe €26.89 ギフトカード ¥5,000 合計 ¥5,000 Mocha Latte $5.50 Loyalty (10% off) -$0.55 Tax $0.51 Total $5.46 Continue Weiter 続行 Continue roastery.com/checkout cartsy.com/checkout showflixapp.com/checkout roastery.com/checkout Email E-Mail メールアドレス Email jane.diaz@stripe.com damian.michelfelder@example.com taro.yamada@example.com jane.diaz@stripe.com or oder または or Payment method Zahlungsmethode 支払い方法 Payment method Card Karte カード Card カード番号 有効期限 セキュリティコード Klarna Zahlen Sie jetzt oder in 4 zinsfreien Raten zu je €50.28. Affirm Pay now or in 4 interest-free payments of $40.73. Cash App Crypto PayPay FamilyMart Rechnung US bank account Continue Weiter 続行 Continue Order summary Zusammenfassung der Bestellung 注文概要 Order summary Electric Kett"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:44:25.099Z",
+  "elapsedMs": 17480
+}

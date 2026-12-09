@@ -1,0 +1,83 @@
+{
+  "id": "savee",
+  "name": "Savee",
+  "url": "https://savee.it",
+  "category": "galleries",
+  "episode": 1,
+  "tier": "B",
+  "finalUrl": "https://savee.com/",
+  "metrics": {
+    "title": "Savee – Visual inspiration curated by designers",
+    "description": "Savee is a curated place for visual inspiration. Discover references chosen by designers, collect what matters, and build a sharper eye without ads or clutter.",
+    "lang": "en",
+    "colorScheme": "light",
+    "body": {
+      "fontFamily": "saveeFont, \"saveeFont Fallback\", Savee, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "rgb(64, 64, 64)",
+      "backgroundColor": "rgb(253, 253, 253)",
+      "textTransform": "none"
+    },
+    "h1": {
+      "fontFamily": "saveeFont, \"saveeFont Fallback\", Savee, sans-serif",
+      "fontSize": "96px",
+      "fontWeight": "500",
+      "lineHeight": "92px",
+      "letterSpacing": "-5.76px",
+      "color": "rgb(10, 10, 10)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "paragraph": {
+      "fontFamily": "saveeFont, \"saveeFont Fallback\", Savee, sans-serif",
+      "fontSize": "21px",
+      "fontWeight": "400",
+      "lineHeight": "28.875px",
+      "letterSpacing": "-0.63px",
+      "color": "rgb(64, 64, 64)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "I\nn\ns\np\ni\nr\na\nt\ni\no\nn\n c\nu\nr\na\nt\ne\nd\n b\ny\n d\ne\ns\ni\ng\nn\ne\nr\ns\n.",
+    "h2s": [
+      "Finding the right reference took hours. Now it’s one search.",
+      "Give your AI agents taste.",
+      "More than a place to save.",
+      "Turn your saves into your portfolio.",
+      "One library for the whole team.",
+      "Go Pro. Save without limits."
+    ],
+    "navItems": [
+      "Features",
+      "Teams",
+      "Pricing",
+      "Log in",
+      "Join for free"
+    ],
+    "fonts": [
+      "saveeFont",
+      "saveeFont Fallback",
+      "saveeFontItalic",
+      "saveeFontItalic Fallback"
+    ],
+    "rootVars": {},
+    "textBlockWidth": 1600,
+    "paragraphWidth": 672,
+    "paragraphParentWidth": 1280,
+    "estimatedMeasureCh": 84,
+    "hasCanvas": false,
+    "hasVideo": true,
+    "hasWebGL": true,
+    "sectionCount": 8,
+    "linkCount": 74,
+    "bodyText": "Features Teams Pricing Log in Join for free I n s p i r a t i o n c u r a t e d b y d e s i g n e r s . Savee is where leading creatives share what inspires them and spot where aesthetics are heading, so they can do their best work. 1.5M designers, from all over the world. Join for free See plans Free for your first 150 saves. No card needed. Trusted by designers at A designer’s dream. Meticulously curated inspiration that sparks new ideas and keeps me ahead of the trends. The only resource I need. Mily McClelland Senior Staff Designer at Google Finding the right reference took hours. Now it’s one search. Every designer has a folder of screenshots nobody can find anything in. Savee turns it into a library you can search by word, by color, by image or by tag. burnt orange Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Save Give your AI agents taste. Savee MCP connects Claude, Cursor and any MCP-compatible tool to your library and to 6M+ curated references, so what your agent makes starts from taste, not guesses. Connect MCP Available on Pro & Team plans More than a place to save. Templates to start from and a masterclass to sharpen your eye, made by the people who curate Savee. Marketplace 150+ motion and design templates made by Savee, ready to drop into your own work. Design Masterclass Nine episodes on visual design and craft, taught through real projects. Included with Pro. Turn your saves into your portfolio. Pick a template in Savee’s easy-to-use portfolio editor, put your work next to the references that shaped it, and publish it on your own domain. Create your site Included in Portfolio Crafted templates, an easy editor. Start from a template designed by the Savee team, arrange your work in an ed"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:42:53.713Z",
+  "elapsedMs": 18390
+}

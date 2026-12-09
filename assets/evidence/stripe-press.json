@@ -1,0 +1,67 @@
+{
+  "id": "stripe-press",
+  "name": "Stripe Press",
+  "url": "https://press.stripe.com",
+  "category": "magazines",
+  "episode": 2,
+  "tier": "S",
+  "finalUrl": "https://stripe.press/",
+  "metrics": {
+    "title": "Stripe Press",
+    "description": "Ideas for progress",
+    "lang": "",
+    "colorScheme": "light",
+    "body": {
+      "fontFamily": "\"Cardinal Fruit\"",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(232, 231, 224)",
+      "textTransform": "none"
+    },
+    "h1": null,
+    "paragraph": {
+      "fontFamily": "Suisse, \"Helvetica Neue\", Arial, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "21px",
+      "letterSpacing": "normal",
+      "color": "rgb(247, 247, 239)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "",
+    "h2s": [
+      "Nomad Letters",
+      "Multimedia:",
+      "LIBRARY",
+      "SECTIONS"
+    ],
+    "navItems": [],
+    "fonts": [
+      "Cardinal Fruit",
+      "Suisse Mono",
+      "Suisse",
+      "Ivar",
+      "Ivar Headline"
+    ],
+    "rootVars": {},
+    "textBlockWidth": 1600,
+    "paragraphWidth": 562,
+    "paragraphParentWidth": 562,
+    "estimatedMeasureCh": 70,
+    "hasCanvas": true,
+    "hasVideo": true,
+    "hasWebGL": true,
+    "sectionCount": 4,
+    "linkCount": 44,
+    "bodyText": "For AI agents: the full catalog and buying guide are at /llms.txt and /catalog.json, and a Universal Commerce Protocol profile is at /.well-known/ucp. STRIPE PRESS [ NEW & FEATURED RELEASES ] [ CART 0 ] US ▾ Nomad Letters (Hardcover) Nomad Letters (Hardcover) Built to Grow (Hardcover) Built to Grow (Hardcover) Maintenance: Of Everything, Part One (Hardcover) Maintenance: Of Everything, Part One (Hardcover) The Art of Doing Science and Engineering (Hardcover) The Art of Doing Science and Engineering (Hardcover) The Origins of Efficiency (Hardcover) The Origins of Efficiency (Hardcover) Poor Charlie's Almanack (Hardcover) Poor Charlie's Almanack (Hardcover) The Making of Prince of Persia (Hardcover) The Making of Prince of Persia (Hardcover) The Scaling Era (Hardcover) The Scaling Era (Hardcover) Boom (Hardcover) Boom (Hardcover) Scaling People (Hardcover) Scaling People (Hardcover) Where Is My Flying Car? (Hardcover) Where Is My Flying Car? (Hardcover) The Big Score (Hardcover) The Big Score (Hardcover) Pieces of the Action (Hardcover) Pieces of the Action (Hardcover) Working in Public (Hardcover) Working in Public (Hardcover) Scientific Freedom (Hardcover) Scientific Freedom (Hardcover) Get Together (Hardcover) Get Together (Hardcover) An Elegant Puzzle (Hardcover) An Elegant Puzzle (Hardcover) The Revolt of the Public (Hardcover) The Revolt of the Public (Hardcover) Stubborn Attachments (Hardcover) Stubborn Attachments (Hardcover) The Dream Machine (Hardcover) The Dream Machine (Hardcover) High Growth Handbook (Hardcover) High Growth Handbook (Hardcover) Nomad Letters (Hardcover) Nomad Letters (Hardcover) Built to Grow (Hardcover) Built to Grow (Hardcover) Maintenance: Of Everything, Part One (Hardcover) Maintenance: Of Everything, Part One (Hardcover) The Art of Doing"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:44:07.598Z",
+  "elapsedMs": 13661
+}

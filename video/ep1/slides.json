@@ -1,0 +1,381 @@
+{
+  "episode": 1,
+  "title": "灵感入口与判断力",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "DESIGN REFERENCES / EP1 OF 3",
+      "title": "灵感入口与判断力",
+      "subtitle": "19 个画廊与媒体站：先建立判断，再谈审美",
+      "narration": "这是三集设计参考视频的第一集。我们先用十九个画廊和媒体站，解决一个问题：去哪里找参考，以及怎么判断它值不值得看。"
+    },
+    {
+      "type": "divider",
+      "num": "01",
+      "title": "画廊：如何筛参考",
+      "subtitle": "不是收藏链接，是拆筛选维度",
+      "count": "14 个站",
+      "narration": "画廊：如何筛参考。不是收藏链接，是拆筛选维度。"
+    },
+    {
+      "type": "site",
+      "index": 1,
+      "total": 19,
+      "id": "awwwards",
+      "name": "Awwwards",
+      "cat": "画廊与灵感库",
+      "tier": "S",
+      "url": "https://www.awwwards.com",
+      "blurb": "奖项制画廊，工艺与视觉冲击的风向标，噪声大但样本最全。",
+      "points": [
+        "奖项制画廊，工艺与视觉冲击的风向标，噪声大但样本最全。",
+        "参考等级 S",
+        "类别 画廊与灵感库"
+      ],
+      "shot": "assets/screenshots/awwwards.jpg",
+      "narration": "第 1 个，Awwwards。奖项制画廊，工艺与视觉冲击的风向标，噪声大但样本最全。 把“推荐”写成有维度的评价。哪怕只是“版式 / 阅读 / 动效”三项各打一分，读者也能知道你为什么选它，而不是只知道它得过奖。"
+    },
+    {
+      "type": "site",
+      "index": 2,
+      "total": 19,
+      "id": "godly",
+      "name": "Godly",
+      "cat": "画廊与灵感库",
+      "tier": "A",
+      "url": "https://godly.website",
+      "blurb": "每周只收少量站，品味向精选，适合快速建立判断。",
+      "points": [
+        "每周只收少量站，品味向精选，适合快速建立判断。",
+        "参考等级 A",
+        "类别 画廊与灵感库"
+      ],
+      "shot": "assets/screenshots/godly.jpg",
+      "narration": "第 2 个，Godly。每周只收少量站，品味向精选，适合快速建立判断。 把正文压到 13–14px，把标签交给等宽字体。信息的“密度感”不是靠字号大，而是靠字号小 + 层级清楚。"
+    },
+    {
+      "type": "site",
+      "index": 3,
+      "total": 19,
+      "id": "siteinspire",
+      "name": "SiteInspire",
+      "cat": "画廊与灵感库",
+      "tier": "A",
+      "url": "https://www.siteinspire.com",
+      "blurb": "可按 Minimal、Grid、Unusual Layout 筛选的版式样本库。",
+      "points": [
+        "可按 Minimal、Grid、Unusual Layout 筛选的版式样本库。",
+        "参考等级 A",
+        "类别 画廊与灵感库"
+      ],
+      "shot": "assets/screenshots/siteinspire.jpg",
+      "narration": "第 3 个，SiteInspire。可按 Minimal、Grid、Unusual Layout 筛选的版式样本库。 在标签旁写计数。读者需要知道这个分类有多厚，作者也需要知道这个方向有多挤。"
+    },
+    {
+      "type": "site",
+      "index": 4,
+      "total": 19,
+      "id": "minimal-gallery",
+      "name": "Minimal Gallery",
+      "cat": "画廊与灵感库",
+      "tier": "A",
+      "url": "https://minimal.gallery",
+      "blurb": "只收极简站，做克制风格时的第一站。",
+      "points": [
+        "只收极简站，做克制风格时的第一站。",
+        "参考等级 A",
+        "类别 画廊与灵感库"
+      ],
+      "shot": "assets/screenshots/minimal-gallery.jpg",
+      "narration": "第 4 个，Minimal Gallery。只收极简站，做克制风格时的第一站。 暗色模式不要用纯黑反白。背景用 #1a1a1a 附近的灰，文字用 #e6e6e6，留一层灰阶给卡片和分隔线。"
+    },
+    {
+      "type": "site",
+      "index": 5,
+      "total": 19,
+      "id": "httpster",
+      "name": "Httpster",
+      "cat": "画廊与灵感库",
+      "tier": "A",
+      "url": "https://httpster.net",
+      "blurb": "更字体驱动、更生猛的选品，平衡 Awwwards 的商业味。",
+      "points": [
+        "更字体驱动、更生猛的选品，平衡 Awwwards 的商业味。",
+        "参考等级 A",
+        "类别 画廊与灵感库"
+      ],
+      "shot": "assets/screenshots/httpster.jpg",
+      "narration": "第 5 个，Httpster。更字体驱动、更生猛的选品，平衡 Awwwards 的商业味。 用“气质词”做分类。Colourful、Dark、Grid、Minimal 比“行业”更接近设计师找参考时的真实语言。"
+    },
+    {
+      "type": "site",
+      "index": 6,
+      "total": 19,
+      "id": "land-book",
+      "name": "Land-book",
+      "cat": "画廊与灵感库",
+      "tier": "B",
+      "url": "https://land-book.com",
+      "blurb": "按行业筛选落地页，找 section 结构最快。",
+      "points": [
+        "按行业筛选落地页，找 section 结构最快。",
+        "参考等级 B",
+        "类别 画廊与灵感库"
+      ],
+      "shot": "assets/screenshots/land-book.jpg",
+      "narration": "第 6 个，Land-book。按行业筛选落地页，找 section 结构最快。 按 section 建参考，而不是按整站。首屏、定价、推荐语、页脚各找 2–3 个样本，拼起来才是自己的页面。"
+    },
+    {
+      "type": "site",
+      "index": 7,
+      "total": 19,
+      "id": "mobbin",
+      "name": "Mobbin",
+      "cat": "画廊与灵感库",
+      "tier": "A",
+      "url": "https://mobbin.com",
+      "blurb": "真实产品界面截图库，看组件与间距的实际值。",
+      "points": [
+        "真实产品界面截图库，看组件与间距的实际值。",
+        "参考等级 A",
+        "类别 画廊与灵感库"
+      ],
+      "shot": "assets/screenshots/mobbin.jpg",
+      "narration": "第 7 个，Mobbin。真实产品界面截图库，看组件与间距的实际值。 把标题阶写成变量。44/60/80 三档，字重和字距一起变，不是只改 font-size。"
+    },
+    {
+      "type": "site",
+      "index": 8,
+      "total": 19,
+      "id": "refero",
+      "name": "Refero",
+      "cat": "画廊与灵感库",
+      "tier": "A",
+      "url": "https://refero.design",
+      "blurb": "产品页面与流程拆解，适合找界面模式。",
+      "points": [
+        "正文 16px/24px、字重 500；标题 50px/60px、字距 -1px。",
+        "正文栏约 512px（64ch），流程卡片可以突破栏宽。",
+        "不设品牌色，让产品截图提供颜色。"
+      ],
+      "shot": "assets/screenshots/refero.jpg",
+      "narration": "第 8 个，Refero。产品页面与流程拆解，适合找界面模式。 给流程截图，而不是单屏截图。默认、hover、focus、禁用四张图并排，比一段文字更能说明交互。"
+    },
+    {
+      "type": "site",
+      "index": 9,
+      "total": 19,
+      "id": "hoverstat",
+      "name": "Hoverstat.es",
+      "cat": "画廊与灵感库",
+      "tier": "A",
+      "url": "https://www.hoverstat.es",
+      "blurb": "另类/实验站策展，专收怪但成立的设计。",
+      "points": [
+        "另类/实验站策展，专收怪但成立的设计。",
+        "参考等级 A",
+        "类别 画廊与灵感库"
+      ],
+      "shot": "assets/screenshots/hoverstat.jpg",
+      "narration": "第 9 个，Hoverstat.es。另类/实验站策展，专收怪但成立的设计。 一条一卡，带日期、域名、点评、credits。推荐的分量来自“有人看过并写了判断”，不是链接数量。"
+    },
+    {
+      "type": "site",
+      "index": 10,
+      "total": 19,
+      "id": "cosmos",
+      "name": "Cosmos",
+      "cat": "画廊与灵感库",
+      "tier": "B",
+      "url": "https://www.cosmos.so",
+      "blurb": "视觉灵感收集平台，可按颜色检索。",
+      "points": [
+        "正文 16px/24px；标题 72px/72px、字重 700、字距 -2.88px。",
+        "正文栏 1526px 是展示尺度，长文不要用；页头 56px、外高 92px。",
+        "等宽做标签，定制显示字体做标题。"
+      ],
+      "shot": "assets/screenshots/cosmos.jpg",
+      "narration": "第 10 个，Cosmos。视觉灵感收集平台，可按颜色检索。 给图片加主色元数据，做“按色找图”。这是看图时最自然的检索方式，比标签更直觉。"
+    },
+    {
+      "type": "site",
+      "index": 11,
+      "total": 19,
+      "id": "savee",
+      "name": "Savee",
+      "cat": "画廊与灵感库",
+      "tier": "B",
+      "url": "https://savee.it",
+      "blurb": "平面、字体、品牌向的参考收集。",
+      "points": [
+        "标题 96px/92px、字重 500、字距 -5.76px；正文 16px/24px。",
+        "正文栏约 672px（84ch），图片流可以更宽。",
+        "不设强调色，标题就是品牌。"
+      ],
+      "shot": "assets/screenshots/savee.jpg",
+      "narration": "第 11 个，Savee。平面、字体、品牌向的参考收集。 刊头可以紧字距，正文不要。96px 标题配 -5.76px 字距成立，16px 正文配负字距会难读。"
+    },
+    {
+      "type": "site",
+      "index": 12,
+      "total": 19,
+      "id": "brutalist-websites",
+      "name": "Brutalist Websites",
+      "cat": "画廊与灵感库",
+      "tier": "B",
+      "url": "https://brutalistwebsites.com",
+      "blurb": "粗野主义网页档案，看反网格与原生 HTML 的力量。",
+      "points": [
+        "粗野主义网页档案，看反网格与原生 HTML 的力量。",
+        "参考等级 B",
+        "类别 画廊与灵感库"
+      ],
+      "shot": "assets/screenshots/brutalist-websites.jpg",
+      "narration": "第 12 个，Brutalist Websites。粗野主义网页档案，看反网格与原生 HTML 的力量。 把“不做设计”留给边缘页面。404、关于、实验页可以原生排版，主站必须克制。"
+    },
+    {
+      "type": "site",
+      "index": 13,
+      "total": 19,
+      "id": "siiimple",
+      "name": "Siiimple",
+      "cat": "画廊与灵感库",
+      "tier": "C",
+      "url": "https://siiimple.com",
+      "blurb": "极简站聚合，量少但风格统一。",
+      "points": [
+        "标题 30px/36px、字重 600、字距 -1px；正文 14px/21px。",
+        "正文栏约 423px（60ch），卡片网格可以更宽。",
+        "分类计数直接写进标签，如 Architecture 50。"
+      ],
+      "shot": "assets/screenshots/siiimple.jpg",
+      "narration": "第 13 个，Siiimple。极简站聚合，量少但风格统一。 分类计数 + 行业维度。它不新，但能回答“我这个行业能做成什么样”，比风格标签更实用。"
+    },
+    {
+      "type": "site",
+      "index": 14,
+      "total": 19,
+      "id": "unsection",
+      "name": "Unsection",
+      "cat": "画廊与灵感库",
+      "tier": "B",
+      "url": "https://unsection.com",
+      "blurb": "单区块截图层，按 section 找版式。",
+      "points": [
+        "标题 56px/53.2px、字重 600、字距 -2.8px；正文 16px/24px。",
+        "正文栏约 380px（48ch）；Hero 843、Feature 2,332 这类计数放在首屏。",
+        "等宽做分类，无衬线做标题。"
+      ],
+      "shot": "assets/screenshots/unsection.jpg",
+      "narration": "第 14 个，Unsection。单区块截图层，按 section 找版式。 把页面拆成零件。Hero、Feature、CTA、Footer 各有计数和样本，写作时按零件找参考。"
+    },
+    {
+      "type": "divider",
+      "num": "02",
+      "title": "媒体：如何判断",
+      "subtitle": "从新闻流到细节库，练自己的眼光",
+      "count": "5 个站",
+      "narration": "媒体：如何判断。从新闻流到细节库，练自己的眼光。"
+    },
+    {
+      "type": "site",
+      "index": 15,
+      "total": 19,
+      "id": "its-nice-that",
+      "name": "It's Nice That",
+      "cat": "media",
+      "tier": "A",
+      "url": "https://www.itsnicethat.com",
+      "blurb": "每日设计新闻，扩视野。",
+      "points": [
+        "正文 20px/32px（1.6）；正文栏约 488px（49ch）。",
+        "学科导航 + 大图卡片；433 个链接。",
+        "栏目用原色标签：blue/green/orange/red/yellow。"
+      ],
+      "shot": "assets/screenshots/its-nice-that.jpg",
+      "narration": "第 15 个，It's Nice That。每日设计新闻，扩视野。 推荐卡片用“大图 + 一句判断”。图片占 2/3，文字只回答“是什么/为什么值得看”。"
+    },
+    {
+      "type": "site",
+      "index": 16,
+      "total": 19,
+      "id": "bpo",
+      "name": "BP&O",
+      "cat": "media",
+      "tier": "B",
+      "url": "https://bpando.org",
+      "blurb": "品牌识别评论，看设计决策而非成品。",
+      "points": [
+        "正文 20px/28px（1.4）；标题 45.35px/54.42px、字重 500、字距 -0.907px。",
+        "正文栏 737px（74ch）；衬线正文 + 无衬线标题。",
+        "评论结构：背景 / 问题 / 解法 / 结果。"
+      ],
+      "shot": "assets/screenshots/bpo.jpg",
+      "narration": "第 16 个，BP&O。品牌识别评论，看设计决策而非成品。 评论写“背景 / 问题 / 解法 / 结果”。读者要的是判断，不是成品图。"
+    },
+    {
+      "type": "site",
+      "index": 17,
+      "total": 19,
+      "id": "brand-identity",
+      "name": "The Brand Identity",
+      "cat": "media",
+      "tier": "B",
+      "url": "https://the-brandidentity.com",
+      "blurb": "品牌项目深度拆解。",
+      "points": [
+        "正文 24.48px/31.824px（1.3）；标题 53.28px/63.936px、字重 400。",
+        "段落 12.16px/16.416px；正文栏 1227px，展示尺度。",
+        "Times Now 展示衬线 + NB International；蓝 #0000f5 只做链接。"
+      ],
+      "shot": "assets/screenshots/brand-identity.jpg",
+      "narration": "第 17 个，The Brand Identity。品牌项目深度拆解。 展示衬线 + 蓝色链接。#0000f5 只用于链接，比默认蓝更有品牌感。"
+    },
+    {
+      "type": "site",
+      "index": 18,
+      "total": 19,
+      "id": "design-spells",
+      "name": "Design Spells",
+      "cat": "media",
+      "tier": "A",
+      "url": "https://designspells.com",
+      "blurb": "微交互细节库：hover、加载、转场。",
+      "points": [
+        "标题 96px/96px、字重 300、字距 -2.4px；正文 16px/24px。",
+        "段落 24px/32px；正文栏约 187px。",
+        "场景标签：404、加载、转场、彩带、Dynamic Island。"
+      ],
+      "shot": "assets/screenshots/design-spells.jpg",
+      "narration": "第 18 个，Design Spells。微交互细节库：hover、加载、转场。 按场景分类微交互。404、加载、转场、彩带，读者按“我要做什么”找。"
+    },
+    {
+      "type": "site",
+      "index": 19,
+      "total": 19,
+      "id": "component-gallery",
+      "name": "Component Gallery",
+      "cat": "media",
+      "tier": "B",
+      "url": "https://component.gallery",
+      "blurb": "各家设计系统的组件模式横向对照。",
+      "points": [
+        "正文 16px/24px；标题同尺寸、字重 400；段落 16.33px/24.49px。",
+        "正文栏 695px（87ch）；60 组件 / 95 系统 / 2,671 示例。",
+        "暖炭灰：底 #343232、次级 #4a4846、高亮 #1f1d1d、文字 #ccc9c5。"
+      ],
+      "shot": "assets/screenshots/component-gallery.jpg",
+      "narration": "第 19 个，Component Gallery。各家设计系统的组件模式横向对照。 同一组件横向对比。95 个设计系统怎么做同一个按钮，差异比单点推荐更有用。"
+    },
+    {
+      "type": "outro",
+      "title": "先建立坐标，再动手",
+      "lines": [
+        "EP1 覆盖 19 个站",
+        "完整分析见 01-galleries.md 与 07-motion-media.md",
+        "下一集：长文、字体与杂志"
+      ],
+      "narration": "这一集的十九个站，完整分析在 design-references 的 01 和 07 文件里。下一集，我们进入长文、字体和杂志。"
+    }
+  ]
+}

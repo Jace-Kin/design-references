@@ -1,0 +1,81 @@
+{
+  "id": "siteinspire",
+  "name": "SiteInspire",
+  "url": "https://www.siteinspire.com",
+  "category": "galleries",
+  "episode": 1,
+  "tier": "A",
+  "finalUrl": "https://www.siteinspire.com/",
+  "metrics": {
+    "title": "Best Website Design Inspiration | Siteinspire",
+    "description": "Discover the best website designs and web design inspiration. A curated showcase of creative websites, updated daily.",
+    "lang": "en",
+    "colorScheme": "light",
+    "body": {
+      "fontFamily": "fontSctoGroteskA, \"fontSctoGroteskA Fallback\"",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "20px",
+      "letterSpacing": "-0.4px",
+      "color": "lab(8.30603 0.618205 -2.16572)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "textTransform": "none"
+    },
+    "h1": {
+      "fontFamily": "fontSctoGroteskA, \"fontSctoGroteskA Fallback\"",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "lineHeight": "32px",
+      "letterSpacing": "-0.4px",
+      "color": "lab(8.30603 0.618205 -2.16572)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "paragraph": {
+      "fontFamily": "fontSctoGroteskA, \"fontSctoGroteskA Fallback\"",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": "20px",
+      "letterSpacing": "-0.4px",
+      "color": "lab(47.8878 1.65477 -5.77283)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "A showcase of the web’s finest design + talent",
+    "h2s": [],
+    "navItems": [
+      "Websites",
+      "Profiles",
+      "Fonts",
+      "About",
+      "SiteinspireSiteinspire",
+      "Website Inspiration Gallery",
+      "Designer & Agency Profiles",
+      "About Siteinspire",
+      "Sponsorship & Advertising",
+      "Contact Us",
+      "Privacy Policy",
+      "Today's Best Websites"
+    ],
+    "fonts": [
+      "fontSctoGroteskA",
+      "fontSctoGroteskA Fallback"
+    ],
+    "rootVars": {},
+    "textBlockWidth": 1600,
+    "paragraphWidth": 469,
+    "paragraphParentWidth": 533,
+    "estimatedMeasureCh": 67,
+    "hasCanvas": false,
+    "hasVideo": false,
+    "hasWebGL": true,
+    "sectionCount": 1,
+    "linkCount": 239,
+    "bodyText": "Skip to main content Websites Profiles Fonts About Subscribe A showcase of the web’s finest design + talent Subscribe to the weekly edit Popular Categories Styles Types Subjects Platforms Agencies & Consultancies 2,414 Typographic 2,108 Design & Art Direction 1,950 Portfolio 1,449 Web & Interactive Design 911 E-Commerce 891 Minimal 862 Fashion 800 Grid Layout 675 Unusual Layout 671 Art 496 Photography 479 Berry eReader 2026-11-23 Joshua Kaplan Stripe Press 2026-11-19 Sydopia 2026-11-17 Sydney Jacobson maximale 2026-11-17 Karina Stalka Mobbin The world's largest mobile & web design reference library Martin Foucaut 2026-11-17 Husk 2026-11-14 Kaleido Grafik KOLFEST 2026-11-12 Bermet Darbish ETOILE 2026-11-12 Charles 2026-11-12 Primal Instinct 2026-11-12 wawww Frédéric Lord 2026-11-11 Frédéric Lord Arrova 2026-11-11 Conwest Developments 2026-11-11 ZAK Haikoo Studio 2026-11-11 Haikoo Studio Jon Pilkington 2026-11-11 Cliff Studio MOXIE Theatre 2026-11-11 REUNION Tacaloa 2026-11-10 Contra Studio Coaika 2026-11-10 LED 2026-11-10 Kyle Morck WHO THE FUCK IS SARAH SEY ? 2026-11-10 Numbered Wedge 2026-11-10 Domaine Public Made Thought 2026-11-10 Kaleido Grafik Olivia Plender 2026-11-10 Kieran Startup Type Darkroom 2026-11-10 Amanda Guo Maison Integré 2026-11-10 Della Mattia Institute for Postnatural Studies 2026-11-10 Office Benganz 2026-11-10 No Plans Atera 2026-11-10 Theo Plawinski Collective Gallery 2026-11-10 The Touch Agency Under10Archive 2026-11-10 Tasio Calvo TYPICAL 2026-11-10 Glasfurd & Walker Josef & Anni Albers Foundation 2026-11-10 Bureau for Visual Affairs Chambres d'Amis 2026-11-10 Salt&Bits TABLE 2026-11-10 Studio 鳴 Établissements 2026-11-10 Double Dimanche 2026-11-10 Della Mattia ISTD Awards 2026-11-10 Upclose Blond 2026-10-29 Engine / BLOND David McGillivray 2026-"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:42:21.894Z",
+  "elapsedMs": 8539
+}

@@ -1,0 +1,86 @@
+{
+  "id": "unsection",
+  "name": "Unsection",
+  "url": "https://unsection.com",
+  "category": "galleries",
+  "episode": 1,
+  "tier": "B",
+  "finalUrl": "https://www.unsection.com/",
+  "metrics": {
+    "title": "Section-First Website Design Inspiration | Unsection",
+    "description": "Browse curated website section design inspiration for landing pages, SaaS products, portfolios, ecommerce, and modern digital products.",
+    "lang": "en",
+    "colorScheme": "dark",
+    "body": {
+      "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1": {
+      "fontFamily": "generalSans, sans-serif, sans-serif",
+      "fontSize": "56px",
+      "fontWeight": "600",
+      "lineHeight": "53.2px",
+      "letterSpacing": "-2.8px",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "paragraph": {
+      "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "27px",
+      "letterSpacing": "normal",
+      "color": "rgba(255, 255, 255, 0.6)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "Section-First Website Design Inspiration",
+    "h2s": [
+      "Latest"
+    ],
+    "navItems": [
+      "Sections",
+      "Types",
+      "Industries",
+      "Fonts",
+      "OG images",
+      "Templates",
+      "Login",
+      "Join for free",
+      "Hero843",
+      "Testimonials360",
+      "Feature2,332",
+      "CTA516"
+    ],
+    "fonts": [
+      "Geist Mono",
+      "generalSans"
+    ],
+    "rootVars": {
+      "--ink": "currentColor",
+      "--font-general-sans": "'generalSans', sans-serif"
+    },
+    "textBlockWidth": 1600,
+    "paragraphWidth": 380,
+    "paragraphParentWidth": 380,
+    "estimatedMeasureCh": 48,
+    "hasCanvas": false,
+    "hasVideo": false,
+    "hasWebGL": true,
+    "sectionCount": 3,
+    "linkCount": 171,
+    "bodyText": "Sections Types Industries Fonts OG images Templates / Login Join for free Hero843 Testimonials360 Feature2,332 CTA516 Footer431 Blog219 Navbar211 Pricing188 Logo213 FAQs187 Team131 Contact121 Portfolio122 Section-First Website Design Inspiration Browse the best website section design examples — fresh ideas for your next build. 03 / 03 Span Survey Sentiment Hero Section Hero 89 visitors last week Latest Bond Site Links Footer · today Sphere Customer Stories Hero · today Bond Founder Contact CTA · today Bond Common Questions FAQ · today Bond Data Privacy Feature · today Website 5,975 Community 90 Style Layout Elements Sort Latest Build this Footer Bond Site Links Footer Section Build this CTA Bond Founder Contact CTA Section Build this FAQ Bond Common Questions FAQ Section Ad Premium Sections for Shadcn UI Build this Feature Bond Data Privacy Feature Section Build this Testimonial Bond Social Proof Testimonial Section Build this Feature Bond Setup Steps Feature Section Build this Feature Bond Workday Routines Feature Section 1 Build this Testimonial Bond Customer Validation Testimonial Section Build this Feature Bond Model Selection Feature Section Build this Feature Bond Task Handoff Feature Section Build this CTA Bond Chat Search CTA Section Build this Feature Bond Daily Workflow Feature Section 1 Build this Feature Bond Automation Routines Feature Section Build this Feature Bond Meeting Prep Feature Section Build this Feature Bond Daily Workflow Feature Section Ad Discover real-world design inspo Build this Hero Bond Task Delegation Hero Section Build this CTA Bond Ai Integration CTA Section Build this FAQ Bond Common Questions FAQ Section Build this Hero Bond Founder Follow-ups Hero Section Build this Pricing Bond Plan Tiers Pricing Section Build this Hero Bond Task D"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:42:57.054Z",
+  "elapsedMs": 14787
+}

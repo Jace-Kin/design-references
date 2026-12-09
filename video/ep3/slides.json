@@ -1,0 +1,443 @@
+{
+  "episode": 3,
+  "title": "产品、动效与工作室",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "DESIGN REFERENCES / EP3 OF 3",
+      "title": "产品、动效与工作室",
+      "subtitle": "22 个站：系统一致性、视觉上限与手感细节",
+      "narration": "第三集，二十二个站，三组：产品与品牌、设计工作室、动效与交互。这一集的重点不是照搬，而是判断哪些成本你愿意付。"
+    },
+    {
+      "type": "divider",
+      "num": "01",
+      "title": "产品：系统一致性",
+      "subtitle": "字号阶、间距、动效都被定义过",
+      "count": "10 个站",
+      "narration": "产品：系统一致性。字号阶、间距、动效都被定义过。"
+    },
+    {
+      "type": "site",
+      "index": 1,
+      "total": 22,
+      "id": "stripe",
+      "name": "Stripe",
+      "cat": "产品与品牌站",
+      "tier": "S",
+      "url": "https://stripe.com",
+      "blurb": "网格、渐变、文档排版，工程与设计平衡。",
+      "points": [
+        "标题 48px/55.2px、字重 300、字距 -0.96px；正文 16px，段落 14px/19.6px。",
+        "展示栏 920px；文档页另设窄栏，不共用。",
+        "渐变只做品牌区，正文保持黑白灰。"
+      ],
+      "shot": "assets/screenshots/stripe.jpg",
+      "narration": "第 1 个，Stripe。网格、渐变、文档排版，工程与设计平衡。 文档排版独立于营销页。更窄的栏、更大的行高、更多的代码留白。"
+    },
+    {
+      "type": "site",
+      "index": 2,
+      "total": 22,
+      "id": "linear",
+      "name": "Linear",
+      "cat": "产品与品牌站",
+      "tier": "S",
+      "url": "https://linear.app",
+      "blurb": "暗色 UI 与微动效的精度标杆。",
+      "points": [
+        "标题 64px/64px、字重 510、字距 -1.408px；正文 16px/24px。",
+        "prose 624px，页面 1024px，两级宽度分开。",
+        "页头 72px、blur 20px；暗色 + 微渐变。"
+      ],
+      "shot": "assets/screenshots/linear.jpg",
+      "narration": "第 2 个，Linear。暗色 UI 与微动效的精度标杆。 单独定义 prose 宽度。624px 的阅读栏和 1024px 的页面分开，互不迁就。"
+    },
+    {
+      "type": "site",
+      "index": 3,
+      "total": 22,
+      "id": "vercel",
+      "name": "Vercel",
+      "cat": "产品与品牌站",
+      "tier": "A",
+      "url": "https://vercel.com",
+      "blurb": "极简几何与字号阶的克制用法。",
+      "points": [
+        "标题 64px/64px、字重 400、字距 -3.84px；段落 24px/32px。",
+        "Geist Sans/Mono/Pixel 三档；状态色青 #50e3c2、黄 #f5a623、红 #e00。",
+        "留白大，内容少的站才撑得住。"
+      ],
+      "shot": "assets/screenshots/vercel.jpg",
+      "narration": "第 3 个，Vercel。极简几何与字号阶的克制用法。 正文 / 等宽 / 装饰三档字体。不是一套字体包打天下。"
+    },
+    {
+      "type": "site",
+      "index": 4,
+      "total": 22,
+      "id": "apple",
+      "name": "Apple",
+      "cat": "产品与品牌站",
+      "tier": "A",
+      "url": "https://www.apple.com",
+      "blurb": "滚动叙事与首屏节奏。",
+      "points": [
+        "正文 17px/25px（1.47）；标题 34px/50px、字重 600、字距 -0.374px。",
+        "段落 21px/25px；正文栏约 633px。",
+        "首屏一张产品图 + 一句话 + 两个入口。"
+      ],
+      "shot": "assets/screenshots/apple.jpg",
+      "narration": "第 4 个，Apple。滚动叙事与首屏节奏。 首屏只讲一件事。一张图 + 一句话 + 两个入口，比十张卡片有效。"
+    },
+    {
+      "type": "site",
+      "index": 5,
+      "total": 22,
+      "id": "figma",
+      "name": "Figma",
+      "cat": "产品与品牌站",
+      "tier": "A",
+      "url": "https://www.figma.com",
+      "blurb": "产品页信息密度与插画系统。",
+      "points": [
+        "标题 72px/72px、字重 400、字距 -1.44px；正文 16px/23.2px。",
+        "段落 18px/25.2px；正文栏约 368px，展示区更宽。",
+        "导航按用例分组，不按功能列表。"
+      ],
+      "shot": "assets/screenshots/figma.jpg",
+      "narration": "第 5 个，Figma。产品页信息密度与插画系统。 按用例导航。写作、设计、工具、生活，比一堆平行标签更好找。"
+    },
+    {
+      "type": "site",
+      "index": 6,
+      "total": 22,
+      "id": "family",
+      "name": "Family",
+      "cat": "产品与品牌站",
+      "tier": "A",
+      "url": "https://family.co",
+      "blurb": "字体、圆角、弹性动效，视觉语言完整。",
+      "points": [
+        "标题 68px/74.8px、字重 500、字距 -1.36px；段落 17px/26px。",
+        "正文栏约 494px；功能色：绿 #34C759、蓝 #018DFF、粉 #F966AC。",
+        "圆角 + 弹性动效，但只用于交互反馈。"
+      ],
+      "shot": "assets/screenshots/family.jpg",
+      "narration": "第 6 个，Family。字体、圆角、弹性动效，视觉语言完整。 颜色要有语义。绿色收款、蓝色发送、粉色收藏，读者不用读文字就知道状态。"
+    },
+    {
+      "type": "site",
+      "index": 7,
+      "total": 22,
+      "id": "amie",
+      "name": "Amie",
+      "cat": "产品与品牌站",
+      "tier": "A",
+      "url": "https://amie.so",
+      "blurb": "色彩体系与交互手感的标杆。",
+      "points": [
+        "正文 16px/28px（1.75）；行高松，句子短。",
+        "强调粉 #f6a6a6；前景 #262626；阴影内 0.04、外 0.12。",
+        "导航 74px、收件箱 200px，布局像应用界面。"
+      ],
+      "shot": "assets/screenshots/amie.jpg",
+      "narration": "第 7 个，Amie。色彩体系与交互手感的标杆。 阴影用“内 0.04 + 外 0.12”。卡片像纸，不像浮层。"
+    },
+    {
+      "type": "site",
+      "index": 8,
+      "total": 22,
+      "id": "raycast",
+      "name": "Raycast",
+      "cat": "产品与品牌站",
+      "tier": "A",
+      "url": "https://www.raycast.com",
+      "blurb": "暗色体系与键盘交互。",
+      "points": [
+        "标题 64px/64px、字重 600、字距 -1.28px；正文 16px/18.4px。",
+        "圆角阶梯 0/4/6/8/12/16/20/24/100%；间距同样分级。",
+        "等宽做快捷键，衬线做引用，像素字体做彩蛋。"
+      ],
+      "shot": "assets/screenshots/raycast.jpg",
+      "narration": "第 8 个，Raycast。暗色体系与键盘交互。 圆角和间距 token 化。4/8/12/16/24 的阶梯，全站复用。"
+    },
+    {
+      "type": "site",
+      "index": 9,
+      "total": 22,
+      "id": "arc",
+      "name": "Arc",
+      "cat": "产品与品牌站",
+      "tier": "B",
+      "url": "https://arc.net",
+      "blurb": "品牌与 onboarding 动效。",
+      "points": [
+        "标题 76px/86.64px、字重 600、字距 -4.332px；段落 18px/25.38px。",
+        "正文栏约 590px；全页只有 19 个链接。",
+        "时间线用日期节点 + 一句说明，适合年度总结。"
+      ],
+      "shot": "assets/screenshots/arc.jpg",
+      "narration": "第 9 个，Arc。品牌与 onboarding 动效。 年度总结用时间线。日期节点 + 一句说明，比 12 个月列表更有叙事。"
+    },
+    {
+      "type": "site",
+      "index": 10,
+      "total": 22,
+      "id": "superlist",
+      "name": "Superlist",
+      "cat": "产品与品牌站",
+      "tier": "B",
+      "url": "https://superlist.com",
+      "blurb": "插画与玩味，不牺牲可用性。",
+      "points": [
+        "标题 68px/69.36px、字重 700、字距 -3px；段落 18px/29.7px。",
+        "基础字号 12px，正文必须单独定义；正文栏约 992px。",
+        "字体混搭：Fragment Mono、Jersey 10、Haffer XH、Inter、Satoshi。"
+      ],
+      "shot": "assets/screenshots/superlist.jpg",
+      "narration": "第 10 个，Superlist。插画与玩味，不牺牲可用性。 栏目配一套固定插画。不是每篇换图，而是一套可复用的角色/场景。"
+    },
+    {
+      "type": "divider",
+      "num": "02",
+      "title": "工作室：视觉上限",
+      "subtitle": "看胆量，也看成本",
+      "count": "9 个站",
+      "narration": "工作室：视觉上限。看胆量，也看成本。"
+    },
+    {
+      "type": "site",
+      "index": 11,
+      "total": 22,
+      "id": "locomotive",
+      "name": "Locomotive",
+      "cat": "设计工作室",
+      "tier": "S",
+      "url": "https://www.locomotive.ca",
+      "blurb": "滚动叙事与版式切换的动效编排。",
+      "points": [
+        "标题 79.33px/87.27px、字重 400；段落 29.47px/35.36px。",
+        "正文 17px/22.1px；正文栏约 490px。",
+        "作品即首页，2 个 section、56 个链接。"
+      ],
+      "shot": "assets/screenshots/locomotive.jpg",
+      "narration": "第 11 个，Locomotive。滚动叙事与版式切换的动效编排。 首页只放最好的三件作品。不是最新十个，而是最能代表你的三个。"
+    },
+    {
+      "type": "site",
+      "index": 12,
+      "total": 22,
+      "id": "unseen",
+      "name": "Unseen Studio",
+      "cat": "设计工作室",
+      "tier": "S",
+      "url": "https://unseen.co",
+      "blurb": "品牌与动效融合，转场干净。",
+      "points": [
+        "标题 32px/48px、字重 700；正文 16px/24px。",
+        "段落 16px/18.4px；正文栏约 317px，留白为主。",
+        "双字体：Saol Display（展示）+ Neue Montreal（正文）。"
+      ],
+      "shot": "assets/screenshots/unseen.jpg",
+      "narration": "第 12 个，Unseen Studio。品牌与动效融合，转场干净。 衬线 + grotesque 的双字体。一个做展示，一个做正文，气质立刻分开。"
+    },
+    {
+      "type": "site",
+      "index": 13,
+      "total": 22,
+      "id": "lusion",
+      "name": "Lusion",
+      "cat": "设计工作室",
+      "tier": "A",
+      "url": "https://lusion.co",
+      "blurb": "WebGL/3D 叙事，首屏空间感。",
+      "points": [
+        "标题 40px/44px、字重 400；正文 16px/18.4px。",
+        "段落 14px/16.1px；正文栏窄，3D 场景占主。",
+        "酸性绿 #c1ff00 只出现一次；灰蓝 #2b2e3a 做底。"
+      ],
+      "shot": "assets/screenshots/lusion.jpg",
+      "narration": "第 13 个，Lusion。WebGL/3D 叙事，首屏空间感。 一个高饱和强调色只出现一次。酸性绿 #c1ff00 只给关键交互，其余全是灰白。"
+    },
+    {
+      "type": "site",
+      "index": 14,
+      "total": 22,
+      "id": "active-theory",
+      "name": "Active Theory",
+      "cat": "设计工作室",
+      "tier": "A",
+      "url": "https://activetheory.net",
+      "blurb": "实验性交互，滚动与鼠标响应。",
+      "points": [
+        "正文 16px；自定义像素/等宽字体 nbarchitekt。",
+        "内容几乎全在 canvas，DOM 链接为 0；必须有 HTML 兜底。",
+        "只适合彩蛋/专题页，不适合主站。"
+      ],
+      "shot": "assets/screenshots/active-theory.jpg",
+      "narration": "第 14 个，Active Theory。实验性交互，滚动与鼠标响应。 纯 canvas 只留给彩蛋页。主站必须有 HTML 兜底，否则可访问性和 SEO 都会输。"
+    },
+    {
+      "type": "site",
+      "index": 15,
+      "total": 22,
+      "id": "resn",
+      "name": "Resn",
+      "cat": "设计工作室",
+      "tier": "A",
+      "url": "https://www.resn.co.nz",
+      "blurb": "互动叙事，页面像游戏。",
+      "points": [
+        "标题 48px/48px、字重 400；展示段落 26px/45px。",
+        "基础字号 10px 只适合英文标签；中文标签 12px 起。",
+        "正文栏约 761px；项目入口 21 个。"
+      ],
+      "shot": "assets/screenshots/resn.jpg",
+      "narration": "第 15 个，Resn。互动叙事，页面像游戏。 一句主张用 26px/45px。大字 + 宽行高，适合栏目导语，不适合正文。"
+    },
+    {
+      "type": "site",
+      "index": 16,
+      "total": 22,
+      "id": "studio-feixen",
+      "name": "Studio Feixen",
+      "cat": "设计工作室",
+      "tier": "A",
+      "url": "https://studiofeixen.ch",
+      "blurb": "把瑞士平面设计直接搬进网页。",
+      "points": [
+        "正文 13px/17px；标题 20px/23px、字重 400、字距 -0.24px。",
+        "原色：青 #0fc、蓝 #00f、红 #f00、紫 #8b56ff、黑 #2A2A2A。",
+        "色块做分区，图形做摘要；正文页不要用。"
+      ],
+      "shot": "assets/screenshots/studio-feixen.jpg",
+      "narration": "第 16 个，Studio Feixen。把瑞士平面设计直接搬进网页。 原色块做分区。青/蓝/红/紫各管一个 section，替代图片和分隔线。"
+    },
+    {
+      "type": "site",
+      "index": 17,
+      "total": 22,
+      "id": "dia",
+      "name": "DIA Studio",
+      "cat": "设计工作室",
+      "tier": "A",
+      "url": "https://dia.studio",
+      "blurb": "动态识别系统，字体即界面。",
+      "points": [
+        "正文 16px/18px、字重 450；字体 JJannon。",
+        "四级字号：32/36、20/23、16/18、14/16，全站只用这四级。",
+        "Index 页 945 个链接，是内容量的证明。"
+      ],
+      "shot": "assets/screenshots/dia.jpg",
+      "narration": "第 17 个，DIA Studio。动态识别系统，字体即界面。 字号收敛到四级。32/20/16/14，全站只用这四级，不再临时加级。"
+    },
+    {
+      "type": "site",
+      "index": 18,
+      "total": 22,
+      "id": "order",
+      "name": "Order",
+      "cat": "设计工作室",
+      "tier": "A",
+      "url": "https://order.design",
+      "blurb": "纽约工作室，编辑与品牌并重。",
+      "points": [
+        "正文 10px/14.5px；标题 26px/31.85px；段落 12px/17.4px。",
+        "正文栏约 230px（46ch）；556 个链接。",
+        "中文索引字号 12–13px，正文 17–18px；10px 不可用。"
+      ],
+      "shot": "assets/screenshots/order.jpg",
+      "narration": "第 18 个，Order。纽约工作室，编辑与品牌并重。 归档页用三列列表。标题、年份、类型，不需要卡片墙。"
+    },
+    {
+      "type": "site",
+      "index": 19,
+      "total": 22,
+      "id": "buck",
+      "name": "BUCK",
+      "cat": "设计工作室",
+      "tier": "B",
+      "url": "https://buck.co",
+      "blurb": "动效与插画系统的整合。",
+      "points": [
+        "正文 23.82px/33.35px、字重 100；字体 Mabry。",
+        "大而细的展示字只适合一句主张，正文不可用。",
+        "作品墙 43 个链接，让图说话。"
+      ],
+      "shot": "assets/screenshots/buck.jpg",
+      "narration": "第 19 个，BUCK。动效与插画系统的整合。 封面导语用“大而细”。24px/1.4 + 100 字重，只适合一句主张。"
+    },
+    {
+      "type": "divider",
+      "num": "03",
+      "title": "动效：手感细节",
+      "subtitle": "动效是信息，不是装饰",
+      "count": "3 个站",
+      "narration": "动效：手感细节。动效是信息，不是装饰。"
+    },
+    {
+      "type": "site",
+      "index": 20,
+      "total": 22,
+      "id": "rauno",
+      "name": "Rauno Freiberg",
+      "cat": "动效与交互",
+      "tier": "S",
+      "url": "https://rauno.me",
+      "blurb": "交互手感细节集，hover、焦点、过渡。",
+      "points": [
+        "正文 16px/1.0；标题 32px/1.0、字重 500；展示段落 85px。",
+        "正文栏约 198px，极窄；12 个链接。",
+        "信号色：红 #f42800、绿 #00af3f、蓝 #056ff7、黄 #FFFF02。"
+      ],
+      "shot": "assets/screenshots/rauno.jpg",
+      "narration": "第 20 个，Rauno Freiberg。交互手感细节集，hover、焦点、过渡。 把交互做成内容。一个可点的 demo + 一段解释，就是一篇“交互笔记”。"
+    },
+    {
+      "type": "site",
+      "index": 21,
+      "total": 22,
+      "id": "emil",
+      "name": "Emil Kowalski",
+      "cat": "动效与交互",
+      "tier": "A",
+      "url": "https://emilkowal.ski",
+      "blurb": "动效原则与缓动曲线。",
+      "points": [
+        "正文 16px/24px；段落 16px/26.4px；正文栏 644px。",
+        "背景 #fdfdfc；品牌黄 #fad657；灰阶从 #fdfdfc 到 #8d8d86。",
+        "阴影：1px 边框 + 2/8/16px 低透明度三档。"
+      ],
+      "shot": "assets/screenshots/emil.jpg",
+      "narration": "第 21 个，Emil Kowalski。动效原则与缓动曲线。 暖白纸底 + 一个黄色点缀。背景 #fdfdfc，强调 #fad657，比例控制在 5% 以内。"
+    },
+    {
+      "type": "site",
+      "index": 22,
+      "total": 22,
+      "id": "josh-comeau",
+      "name": "Josh Comeau",
+      "cat": "动效与交互",
+      "tier": "A",
+      "url": "https://www.joshwcomeau.com",
+      "blurb": "用交互演示讲 CSS 与动效。",
+      "points": [
+        "正文 16px/24px；标题 32px/48px、字重 700。",
+        "正文栏 627px（78ch）；三字体：Wotfard、Cartograph、Sriracha。",
+        "每个概念配一个可交互 demo，页面含 canvas。"
+      ],
+      "shot": "assets/screenshots/josh-comeau.jpg",
+      "narration": "第 22 个，Josh Comeau。用交互演示讲 CSS 与动效。 每个概念配一个可操作 demo。读一段、动手一次，比读三段有效。"
+    },
+    {
+      "type": "outro",
+      "title": "借系统，不借表象",
+      "lines": [
+        "EP3 覆盖 22 个站",
+        "完整分析见 05、06、07 三个文件",
+        "整套报告共 70 站、5.8 万字"
+      ],
+      "narration": "这一集的二十二个站，完整分析在 05、06、07 三个文件里。整套报告七十个站，五万八千字，希望它帮你省下乱刷的时间。"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "active-theory",
+  "name": "Active Theory",
+  "url": "https://activetheory.net",
+  "category": "studios",
+  "episode": 3,
+  "tier": "A",
+  "finalUrl": "https://activetheory.net/",
+  "metrics": {
+    "title": "Active Theory · Creative Digital Experiences",
+    "description": "Founded in 2012. We blend story, art & technology as an in-house team of passionate makers. Our industry-leading web toolset consistently delivers award-winning work through quality & performance. ",
+    "lang": "en",
+    "colorScheme": "dark",
+    "body": {
+      "fontFamily": "\"Times New Roman\"",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1": null,
+    "paragraph": null,
+    "h1Text": "",
+    "h2s": [],
+    "navItems": [],
+    "fonts": [
+      "nbarchitekt"
+    ],
+    "rootVars": {
+      "--baropacity": "0.0"
+    },
+    "textBlockWidth": 0,
+    "paragraphWidth": null,
+    "paragraphParentWidth": null,
+    "estimatedMeasureCh": 0,
+    "hasCanvas": false,
+    "hasVideo": false,
+    "hasWebGL": true,
+    "sectionCount": 0,
+    "linkCount": 0,
+    "bodyText": "////////////////////////////// ////////////////////////////// ////////////////////////////// ////////////////////////////// ////////////////////////////// ////////////////////////////// ///// /39"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:44:57.650Z",
+  "elapsedMs": 8319
+}

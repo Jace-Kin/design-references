@@ -1,0 +1,77 @@
+{
+  "id": "public-domain-review",
+  "name": "Public Domain Review",
+  "url": "https://publicdomainreview.org",
+  "category": "magazines",
+  "episode": 2,
+  "tier": "A",
+  "finalUrl": "https://publicdomainreview.org/",
+  "metrics": {
+    "title": "The Public Domain Review – Online journal dedicated to showcasing the most interesting and unusual out-of-copyright works available on the web",
+    "description": "Online journal and not-for-profit project dedicated to the exploration of curious and compelling works from the history of art, literature, and ideas.",
+    "lang": "en",
+    "colorScheme": "dark",
+    "body": {
+      "fontFamily": "Alegreya, serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "18.4px",
+      "letterSpacing": "normal",
+      "color": "rgb(29, 39, 49)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1": {
+      "fontFamily": "Alegreya, serif",
+      "fontSize": "32px",
+      "fontWeight": "700",
+      "lineHeight": "36.8px",
+      "letterSpacing": "normal",
+      "color": "rgb(29, 39, 49)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "paragraph": {
+      "fontFamily": "Alegreya, serif",
+      "fontSize": "15.5px",
+      "fontWeight": "400",
+      "lineHeight": "21.7px",
+      "letterSpacing": "normal",
+      "color": "rgb(29, 39, 49)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "",
+    "h2s": [],
+    "navItems": [
+      "Support PDR",
+      "Essays",
+      "Collections",
+      "Explore",
+      "Sources",
+      "Shop",
+      "About",
+      "Blog"
+    ],
+    "fonts": [
+      "Alegreya",
+      "Open Sans"
+    ],
+    "rootVars": {},
+    "textBlockWidth": 1440,
+    "paragraphWidth": 218,
+    "paragraphParentWidth": 251,
+    "estimatedMeasureCh": 27,
+    "hasCanvas": false,
+    "hasVideo": false,
+    "hasWebGL": true,
+    "sectionCount": 0,
+    "linkCount": 152,
+    "bodyText": "Support PDR Essays Collections Explore Sources Shop About Blog OUR END-OF-YEAR FUNDRAISER IS LAUNCHED We need your help to keep the project alive! DONATE TODAY Perks include receiving twice-a-year our very special postcard packs! Next theme … “THE MIND” Bickering Buildings: A Dialogue Between the Churches of Athens in 1854 By Nikos Magouliotis The churches of Athens had much to say in 1854, when an anonymous author staged a squabble between them in newsprint. Nikos Magouliotis eavesdrops on this chatter, finding personified anxieties about Greek architectural identity, foreign influence, and the newly formed nation’s relation to its past. more Culture & History Religion, Myth & Legend 24 Nov 2026 The Public Domain Review is dedicated to the exploration of curious and compelling works from the history of art, literature, and ideas – focusing on works now fallen into the public domain, the vast commons of out-of-copyright material that everyone is free to enjoy, share, and build upon without restrictions. “Magnificent … A model of digital curation” THE GUARDIAN “… a gold mine of fantastic images and stories.” THE NEW YORK TIMES Visit Our Online Shop Explore our selection of fine art prints, all custom made to the highest standards, framed or unframed, and shipped to your door. Start Exploring LATEST ESSAYS Soldiers of Misfortune: The Drawings of Urs Graf the Elder By Miya Tokumitsu Art & Illustration 11 Nov 2026 Wonderful Weather: Floods and Foreboding in 17th-Century Britain By Erik Crnkovich Books Culture & History Religion, Myth & Legend 28 Oct 2026 “Men with Queer Nerves”: The Jumping Frenchmen of Maine By Ross Bullen Culture & History Science & Medicine 14 Oct 2026 Browse More Essays… GET OUR NEWSLETTER Our latest content, your inbox, every fortnight Privacy Policy M"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:44:07.282Z",
+  "elapsedMs": 11247
+}

@@ -1,0 +1,81 @@
+{
+  "id": "rauno",
+  "name": "Rauno Freiberg",
+  "url": "https://rauno.me",
+  "category": "motion",
+  "episode": 3,
+  "tier": "S",
+  "finalUrl": "https://rauno.me/",
+  "metrics": {
+    "title": "Rauno Freiberg",
+    "description": "",
+    "lang": "en",
+    "colorScheme": "light",
+    "body": {
+      "fontFamily": "X, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(237, 237, 237)",
+      "textTransform": "none"
+    },
+    "h1": {
+      "fontFamily": "X, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "fontSize": "32px",
+      "fontWeight": "500",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(23, 23, 23)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "paragraph": {
+      "fontFamily": "X, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+      "fontSize": "85px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(23, 23, 23)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "Rauno Freiberg\nis an Estonian\ninteraction\ndesigner\nworking with Vercel\nand Devouring Details",
+    "h2s": [],
+    "navItems": [],
+    "fonts": [
+      "X",
+      "JetBrains Mono"
+    ],
+    "rootVars": {
+      "--red": "rgb(244,40,0)",
+      "--green": "rgb(0,175,63)",
+      "--blue": "rgb(5,111,247)",
+      "--yellow": "#FFFF02",
+      "--yellow-high-contrast": "#FFEF00",
+      "--orange": "#FF6100",
+      "--orange2": "#FF4D00",
+      "--pink1": "rgb(255,145,169)",
+      "--neon1": "rgb(209,255,0)",
+      "--neon2": "rgb(0,243,255)",
+      "--focus-ring": "2px solid var(--colors-focus)",
+      "--root-background": "var(--colors-gray1)"
+    },
+    "textBlockWidth": 1600,
+    "paragraphWidth": 198,
+    "paragraphParentWidth": 264,
+    "estimatedMeasureCh": 25,
+    "hasCanvas": false,
+    "hasVideo": false,
+    "hasWebGL": true,
+    "sectionCount": 0,
+    "linkCount": 12,
+    "bodyText": "Rauno Freiberg is an Estonian interaction designer working with Vercel and Devouring Details Devouring Details DD Craft Craft History of Software Design Projects Projects Field Notes Twitter 2023 2022 GitHub Email Copied Make it fast. Make it beautiful. Make it consistent. Make it carefully. Make it timeless. Make it soulful. Make it."
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:45:13.813Z",
+  "elapsedMs": 9372
+}

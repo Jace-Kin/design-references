@@ -1,0 +1,68 @@
+{
+  "id": "ciechanowski",
+  "name": "Bartosz Ciechanowski",
+  "url": "https://ciechanow.ski",
+  "category": "editorial",
+  "episode": 2,
+  "tier": "S",
+  "finalUrl": "https://ciechanow.ski/",
+  "metrics": {
+    "title": "Bartosz Ciechanowski",
+    "description": "Interactive articles about science and engineering.",
+    "lang": "en",
+    "colorScheme": "light",
+    "body": {
+      "fontFamily": "\"IBM Plex Sans\", \"Helvetica Neue\", Arial, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(68, 68, 68)",
+      "backgroundColor": "rgb(248, 248, 248)",
+      "textTransform": "none"
+    },
+    "h1": {
+      "fontFamily": "Inter, \"Helvetica Neue\", Arial, sans-serif",
+      "fontSize": "38.4px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "color": "rgb(83, 83, 83)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "paragraph": {
+      "fontFamily": "\"IBM Plex Sans\", \"Helvetica Neue\", Arial, sans-serif",
+      "fontSize": "19.2px",
+      "fontWeight": "400",
+      "lineHeight": "30.72px",
+      "letterSpacing": "normal",
+      "color": "rgb(221, 221, 221)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "Moon",
+    "h2s": [],
+    "navItems": [],
+    "fonts": [
+      "IBM Plex Sans",
+      "Inter"
+    ],
+    "rootVars": {},
+    "textBlockWidth": 800,
+    "paragraphWidth": 704,
+    "paragraphParentWidth": 800,
+    "estimatedMeasureCh": 88,
+    "hasCanvas": true,
+    "hasVideo": false,
+    "hasWebGL": true,
+    "sectionCount": 0,
+    "linkCount": 162,
+    "bodyText": "Bartosz Ciechanowski Blog Archives Patreon X / Twitter Instagram e-mail RSS December 17, 2024 Moon In the vastness of empty space surrounding Earth, the Moon is our closest celestial neighbor. Its face, periodically filled with light and devoured by darkness, has an ever-changing but dependable presence in our skies. In this article, we’ll learn about the Moon and its path around our planet, but to experience that journey first-hand, we have to enter the cosmos itself. Let’s take a look at the Moon as seen from space in all its sunlit glory. You can drag it around to change your point of view, and you can also use the slider to control the date and time: In this convenient view, we can freely pan the camera around to see the Moon and its marvelous craters and mountains from various angles. Unfortunately, we don’t have that freedom of motion in our daily experience – the Moon wanders on its own path across the daily and nightly skies. We can simulate these travels below, where you can see the current position of the Moon in the sky. You can drag that panorama around to adjust your viewing direction – this lets you see the breadth of the sky both above and below the horizon. By dragging the sliders, you can witness how the position of the Moon changes in the sky across days and hours of your local time. As the Moon’s placement in the sky shifts, the little arrow will guide you to its position. You can also drag the little figurine on the globe in the bottom-right corner to see how the sky looks at that location on Earth. If your browser allows it, clicking the button will automatically put the figurine at your current location. This may all feel quite overwhelming at the moment, but we’ll eventually see how all these pieces fit together: Loading... Over the course of one "
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:43:17.750Z",
+  "elapsedMs": 16516
+}

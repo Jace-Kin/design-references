@@ -1,0 +1,74 @@
+{
+  "id": "minimal-gallery",
+  "name": "Minimal Gallery",
+  "url": "https://minimal.gallery",
+  "category": "galleries",
+  "episode": 1,
+  "tier": "A",
+  "finalUrl": "https://minimal.gallery/",
+  "metrics": {
+    "title": "Minimal Gallery – Hand-picked web design inspiration, premium templates, tools and more",
+    "description": "Get inspiration from the best modern website designs, submitted by talented designers worldwide. Discover new sites daily, plus premium Framer & Webflow templates and useful tools for creatives",
+    "lang": "en-US",
+    "colorScheme": "dark",
+    "body": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "23.8px",
+      "letterSpacing": "-0.17px",
+      "color": "rgb(179, 179, 179)",
+      "backgroundColor": "rgb(0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "37px",
+      "fontWeight": "510",
+      "lineHeight": "41.44px",
+      "letterSpacing": "-1.184px",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "paragraph": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "23.8px",
+      "letterSpacing": "-0.17px",
+      "color": "rgb(179, 179, 179)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textTransform": "none"
+    },
+    "h1Text": "For the love of beautiful & functional websites",
+    "h2s": [],
+    "navItems": [
+      "Websites",
+      "Templates",
+      "Tools",
+      "Minimal Gallery",
+      "About",
+      "Submit"
+    ],
+    "fonts": [
+      "Inter"
+    ],
+    "rootVars": {},
+    "textBlockWidth": 1600,
+    "paragraphWidth": 417,
+    "paragraphParentWidth": 470,
+    "estimatedMeasureCh": 49,
+    "hasCanvas": false,
+    "hasVideo": false,
+    "hasWebGL": true,
+    "sectionCount": 4,
+    "linkCount": 267,
+    "bodyText": "Websites Templates Tools Minimal Gallery Search About Submit For the love of beautiful & functional websites Receive a weekly digest via email Published once per week, unsubscribe anytime AI Portfolio Personal Startup One page Agency E-commerce Branding Tools Fashion SAAS Finance Type foundry Non-profit & charity Crypto & web3 Architecture & interior design Animation Consulting Programming Software Online Gallery Directory Food & drink Museum & gallery Real estate Photography Entertainment Product App Music Science Education Healthcare Blog Production Studio Research Pricing All types Burbia Today Lovably 1 day ago Manna 2 days ago Create websites with Readymag Sponsored Leslie World 2 days ago Aitor Murillo 3 days ago ffforum 3 days ago Oblik Studio 4 days ago Chambres d’Amis 4 days ago Shapes by Hydro 5 days ago Opera Neon 5 days ago Ardor 6 days ago MarionaAgency 6 days ago Gianluca Boccia 1 week ago Julie Shannon 1 week ago LORD 1 week ago The Black Dial 1 week ago Sidejob 1 week ago Marcin Borowski 1 week ago Halaska Studio 1 week ago Netcraft Solutions 1 week ago SLOWRAT 2 weeks ago DADA 2026 2 weeks ago Marek Ševčík 2 weeks ago 1 2 3 … 135 Older Minimal Gallery is a curated source of website design inspiration for creatives. Since 2013. Site About Submit to gallery Sponsor Subscribe to digest Bookmarks Contact Legal & privacy Resources Website design inspiration Website templates Tools for creatives Agency website design E-commerce design inspiration Portfolio design inspiration One page websites Social X/Twitter Pinterest Instagram LinkedIn © Minimal Gallery 2013-2026 A project founded by Piet Alt + M Light"
+  },
+  "error": null,
+  "consent": null,
+  "shotSource": "live",
+  "capturedAt": "2026-12-09T06:42:26.037Z",
+  "elapsedMs": 12682
+}
