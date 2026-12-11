@@ -317,10 +317,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--orange);outline-off
 
 @media (max-width:900px){
   html,body{height:auto;overflow:auto}
-  .page-wipe.mobile{left:0;right:0;top:0;bottom:0;z-index:60;clip-path:none}
+  .page-wipe.mobile{left:0;right:0;top:0;bottom:0;z-index:60}
   .page-wipe.mobile b{font-size:18vw;bottom:15vh;left:6vw}
   .page-wipe.mobile span{left:6vw;bottom:4vh}
-  #site.entering{position:absolute;left:0;right:0;top:0;z-index:9;height:auto}
   #rail{width:44px}
   #rail .logo{font-size:10px}
   #top{left:44px;height:32px;padding:0 12px;font-size:8px}
@@ -572,9 +571,41 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--orange);outline-off
     setTimeout(run, 1600);
   }
 
+  function mobileTransition(target, targetLayout, v, fromCover){
+    busy = true;
+    const veil = document.createElement('div');
+    veil.className = 'page-wipe mobile';
+    veil.style.setProperty('--wc', WIPE_COLOR[targetLayout]);
+    veil.style.setProperty('--mk', targetLayout === 'type' ? 'var(--cream)' : 'var(--maroon)');
+    veil.innerHTML = `<b>${esc(list[target].name)}</b><span>${esc(list[target].cat)} / EP${list[target].ep}</span>`;
+    veil.style.animation = `pin${v} .95s cubic-bezier(.76,0,.24,1) both, veilFade .22s .9s both`;
+    els.stage.appendChild(veil);
+    if(fromCover) els.cover.classList.add('leaving');
+
+    // Swap content only after the panel has almost covered the screen.
+    setTimeout(() => {
+      els.site.classList.remove('enter','in','out','entering');
+      els.site.style.setProperty('--ed','.05s');
+      els.site.hidden = false;
+      els.site.style.removeProperty('z-index');
+      els.stage.appendChild(els.site);
+      pos = target;
+      paintSite();
+      window.scrollTo(0, 0);
+    }, 900);
+
+    setTimeout(() => {
+      veil.remove();
+      els.site.style.removeProperty('--ed');
+      els.cover.hidden = true;
+      els.cover.classList.remove('leaving');
+      busy = false;
+    }, 1450);
+  }
+
   function startPageTransition(target, targetLayout, v){
     if(matchMedia('(max-width:900px)').matches){
-      wipe(() => { pos = target; paintSite(); }, LAYOUT_WIPE[targetLayout]);
+      mobileTransition(target, targetLayout, v, false);
       return;
     }
     busy = true;
@@ -615,8 +646,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--orange);outline-off
     const target = ((n||0)%list.length+list.length)%list.length;
     const targetLayout = LAYOUTS[target % LAYOUTS.length];
     const v = LAYOUT_SHAPE[targetLayout];
-    const mobile = matchMedia('(max-width:900px)').matches;
     mode = 'site';
+    if(matchMedia('(max-width:900px)').matches){
+      mobileTransition(target, targetLayout, v, true);
+      return;
+    }
     busy = true;
     els.site.classList.remove('enter','in','out');
     els.site.style.setProperty('--ed','.42s');
@@ -628,35 +662,25 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--orange);outline-off
     els.cover.classList.add('leaving');
 
     const veil = document.createElement('div');
-    veil.className = 'page-wipe' + (mobile ? ' mobile' : '');
+    veil.className = 'page-wipe';
     veil.style.setProperty('--wc', WIPE_COLOR[targetLayout]);
     veil.style.setProperty('--mk', targetLayout === 'type' ? 'var(--cream)' : 'var(--maroon)');
     veil.innerHTML = `<b>${esc(list[target].name)}</b><span>${esc(list[target].cat)} / EP${list[target].ep}</span>`;
     els.stage.appendChild(veil);
 
-    if(mobile){
-      veil.style.opacity = '1';
-      veil.style.transition = 'opacity .42s ease';
-      setTimeout(() => {
-        els.site.classList.add('entering');
-        els.cover.hidden = true;
-        veil.style.opacity = '0';
-      }, 380);
-    }else{
-      els.site.classList.add('enter','p' + v);
-      veil.style.animation = `pin${v} .95s cubic-bezier(.76,0,.24,1) both, veilFade .22s .9s both`;
-      void els.site.offsetWidth;
-    }
+    els.site.classList.add('enter','p' + v);
+    veil.style.animation = `pin${v} .95s cubic-bezier(.76,0,.24,1) both, veilFade .22s .9s both`;
+    void els.site.offsetWidth;
 
     setTimeout(() => {
-      els.site.classList.remove('enter','p' + v,'entering');
+      els.site.classList.remove('enter','p' + v);
       els.site.style.removeProperty('--ed');
       els.site.style.removeProperty('z-index');
       veil.remove();
       els.cover.hidden = true;
       els.cover.classList.remove('leaving');
       busy = false;
-    }, mobile ? 950 : 1750);
+    }, 1750);
   }
 
   function renderGrid(){

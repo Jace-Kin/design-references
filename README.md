@@ -9,10 +9,11 @@
 ## 交互主页
 
 - 在线访问：https://jace-kin.github.io/design-references/
-- 转场录屏：[`research/carousel/transitions/v3-transitions.mp4`](research/carousel/transitions/v3-transitions.mp4)
+- 转场录屏（桌面）：[`research/carousel/transitions/v3-transitions.mp4`](research/carousel/transitions/v3-transitions.mp4)
+- 转场录屏（移动）：[`research/carousel/transitions/mobile/v3-mobile-transitions.mp4`](research/carousel/transitions/mobile/v3-mobile-transitions.mp4)
 - 版式总览：[`research/carousel/layout-sheet.jpg`](research/carousel/layout-sheet.jpg)
 
-首页 ENTER 与内容页之间使用同一套逻辑：旧页固定，目标站名的色板按版式对应的形状盖入，淡出后露出新页。
+首页 ENTER 与内容页之间使用同一套逻辑：旧页固定，目标站名的色板按版式对应的形状盖入，淡出后露出新页。桌面和移动端共用同一套色板、幽灵站名与形状；移动端在色板几乎盖满时切换内容，避免纵向滚动布局跳位。
 
 ## 这份报告解决什么
 
