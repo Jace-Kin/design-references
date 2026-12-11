@@ -4,6 +4,15 @@
 > 正文合计约 5.8 万汉字（57,673 字），平均每站 824 字，最短 801 字，最长 1,042 字。
 
 > 仓库：https://github.com/Jace-Kin/design-references
+> 交互主页（V3.9）：6 种页面版式 + 6 种覆盖式色板转场，源码见 `index-v3.html`
+
+## 交互主页
+
+- 在线访问：https://jace-kin.github.io/design-references/
+- 转场录屏：[`research/carousel/transitions/v3-transitions.mp4`](research/carousel/transitions/v3-transitions.mp4)
+- 版式总览：[`research/carousel/layout-sheet.jpg`](research/carousel/layout-sheet.jpg)
+
+首页 ENTER 与内容页之间使用同一套逻辑：旧页固定，目标站名的色板按版式对应的形状盖入，淡出后露出新页。
 
 ## 这份报告解决什么
 
